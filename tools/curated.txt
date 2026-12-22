@@ -1,0 +1,134 @@
+# name | roles | artifact sets (best first) | sands/goblet/circlet | ER goal | good partners
+# roles: D on-field DPS, S off-field DPS, B buffer/debuffer, H healer, P shielder
+# stats: A ATK% H HP% D DEF% M EM E ER C CRIT X elemental DMG F physical DMG + healing bonus. "a" after / = alternatives joined with ,
+Kamisato Ayaka|D|14001,15040|A/X/C|140|Shenhe,Sangonomiya Kokomi,Kaedehara Kazuha,Escoffier,Furina,Mona
+Jean|H,B|15002,15007|E,A/X,A/C,+|160|Furina,Durin,Kamisato Ayaka
+Lisa|S,B|15007,15005|E,M/X/C|180|Nahida,Kaedehara Kazuha
+Traveler (Anemo)|B|15002|E/X/C|200|Xiangling
+Traveler (Cryo)|S,D|15048,15046|A/A,X/C|140|Danica,Mitya,Odette,Yae Miko,Vesna
+Traveler (Dendro)|S,B|15025|E/X/C|180|Raiden Shogun,Kuki Shinobu,Yae Miko
+Traveler (Electro)|B,S|15020,15007|E/X/C|180|Hu Tao
+Traveler (Geo)|S|15007,15014|E,A/X/C|180|Ningguang
+Traveler (Hydro)|S|15016,15007|E,A/X/C|180|Nahida
+Traveler (Pyro)|B,S|15037,15007|E,A/X/C|180|Mavuika,Mualani,Kinich,Varesa
+Barbara|H|15022,14004|H/H/+|160|Nilou,Nahida
+Kaeya|S|15007,14001|E/X/C|180|Xiangling,Xingqiu,Bennett
+Diluc|D|15006|A,M/X/C|130|Xingqiu,Bennett,Kaedehara Kazuha,Xianyun,Furina
+Razor|D|15018,15044|A/F,X/C|120|Fischl,Mika,Venti,Durin
+Amber|S|15007,15006|E,A/X/C|200|Bennett
+Venti|B,S|15002|E,M/X/C|170|Varka,Durin,Fischl,Ganyu
+Xiangling|S|15020,15006|E,M/X/C|200|Bennett,Xingqiu,Tartaglia,Raiden Shogun,Kaedehara Kazuha
+Beidou|S|15020,15007|E,A/X/C|180|Fischl,Sucrose,Yelan,Xingqiu,Chevreuse
+Xingqiu|S,B|15020,15007|E,A/X/C|180|Hu Tao,Xiangling,Nahida,Raiden Shogun,Kuki Shinobu
+Xiao|D|15023,15039|A/X/C|130|Faruzan,Xianyun,Furina,Bennett
+Ningguang|D|15034,14002|A/X/C|130|Zhongli,Albedo,Bennett,Xilonen
+Klee|D|15006,15044|A/X/C|130|Durin,Bennett,Mona,Nicole,Albedo
+Zhongli|P,B|15017,15007|H/H,X/H,C|130|Hu Tao,Neuvillette,Zibai,Ganyu,Navia
+Fischl|S|15032,15005|A/X/C|110|Beidou,Chevreuse,Sucrose,Keqing,Razor,Tartaglia
+Bennett|H,B|15007|E/H,X/+,C|200|Xiangling,Raiden Shogun,Kaedehara Kazuha,Chevreuse,Arlecchino,Mavuika
+Tartaglia|D|15029,15016|A/X/C|120|Xiangling,Bennett,Kaedehara Kazuha
+Noelle|D,H,P|15021,15031|D/X/C|150|Furina,Gorou,Albedo,Yelan
+Qiqi|H|14004,15022|A/A/+|140|Kamisato Ayaka
+Chongyun|S,B|14001,15007|A,M/X/C|150|Xiangling,Bennett,Wriothesley
+Ganyu|D|14001,15003|A,M/X/C|120|Shenhe,Xiangling,Bennett,Nahida,Zhongli
+Albedo|S|15021,15032|D/X/C|100|Zibai,Klee,Arataki Itto,Navia,Noelle
+Diona|H,P|15017,15007|E,H/H/+|180|Ganyu,Tighnari
+Mona|B,S|15020,15007|E/X/C|200|Klee,Kamisato Ayaka,Ganyu,Durin,Skirk
+Keqing|D|15005,14002|A,M/X/C|130|Fischl,Nahida,Kaedehara Kazuha,Zhongli
+Sucrose|B|15002,10007|M/M/M|160|Fischl,Beidou,Flins,Ineffa,Aino,Klee
+Xinyan|P,S|15007,15018|D,A/F,X/C|160|Eula
+Rosaria|S,B|14001,15007|E,A/X/C|160|Xiangling,Bennett,Kamisato Ayaka
+Hu Tao|D|15006,15019|H,M/X/C|110|Xingqiu,Yelan,Zhongli,Furina,Xilonen
+Kaedehara Kazuha|B|15002|E,M/M/M|160|Tartaglia,Xiangling,Neuvillette,Raiden Shogun,Kamisato Ayaka
+Yanfei|D|15006,15003|A,M/X/C|130|Xingqiu,Bennett,Zhongli,Yelan
+Yoimiya|D|15019,15024|A,M/X/C|110|Yun Jin,Yelan,Xingqiu,Bennett,Chevreuse
+Thoma|P,B|15020,10007|E,H/H,X/H,C|180|Hu Tao,Nahida,Yelan
+Eula|D|15018|A/F,A/C|130|Raiden Shogun,Mika,Rosaria,Fischl
+Raiden Shogun|S,D|15020|E,A/X,A/C|250|Kujou Sara,Bennett,Kaedehara Kazuha,Xiangling,Xingqiu,Yelan,Iansan
+Sayu|H,B|15002,14004|M,E/M,A/M,+|160|Yoimiya
+Sangonomiya Kokomi|H,S|15022,15017,15025|H,E/X,H/+|140|Kamisato Ayaka,Ganyu,Nilou,Nahida,Fischl
+Gorou|B,H|15020,15007|E,D/X,D/C,+|200|Arataki Itto,Noelle,Zibai
+Kujou Sara|B|15007,15020|E,A/X/C|180|Raiden Shogun,Clorinde,Flins
+Arataki Itto|D|15021|D/X/C|120|Gorou,Albedo,Zhongli,Xilonen
+Yae Miko|S|15032,15046|A,M/X,A/C|130|Sandrone,Odette,Nahida,Danica,Raiden Shogun
+Shikanoin Heizou|D|15002,15027|A,M/X/C|130|Bennett,Xiangling,Fischl
+Yelan|S,B|15020,15032|H,E/X/C|180|Hu Tao,Xingqiu,Raiden Shogun,Nahida,Neuvillette
+Kirara|P|15017,15025|H/H/H|150|Yae Miko,Nilou
+Aloy|S|14001,15007|A/X/C|130|Shenhe
+Shenhe|B|15007,15023|A,E/A/A|170|Kamisato Ayaka,Ganyu,Escoffier,Skirk,Wriothesley
+Yun Jin|B,P|15021,15007|E,D/D/D,C|180|Yoimiya,Noelle
+Kuki Shinobu|H,S|15028,15026,15005|M,H/M,H/M,+|120|Nahida,Xingqiu,Yelan,Nilou,Furina,Alhaitham
+Kamisato Ayato|D|15024,15016|A,H/X/C|120|Bennett,Nahida,Fischl,Xiangling
+Collei|S|15025,15007|E,A/X/C|180|Yae Miko,Fischl,Nilou
+Dori|H|15022,15007|H,E/H/+|180|Cyno
+Tighnari|D|15003,15025|M,A/X/C|120|Fischl,Yae Miko,Zhongli,Nahida
+Nilou|B,S|15030,15017|H/H/H|100|Nahida,Lauma,Sangonomiya Kokomi,Yaoyao,Baizhu,Barbara
+Cyno|D|15005,15026|M,A/X/C|130|Nahida,Baizhu,Furina,Xingqiu
+Candace|B|15007,15020|E,H/H,X/H,C|180|Kamisato Ayato,Tartaglia
+Nahida|B,S|15025,15026|M/X,M/C,M|120|Kuki Shinobu,Alhaitham,Nilou,Raiden Shogun,Xingqiu,Cyno,Nefer
+Layla|P,S|15017,15032|H/H,X/H,C|130|Shenhe,Kamisato Ayaka
+Wanderer|D|15027|A/X/C|120|Faruzan,Bennett,Yun Jin,Durin
+Faruzan|B|15020,15017|E/X/C|250|Xiao,Wanderer,Vesna,Chasca
+Yaoyao|H,S|15025,15017|H/H/+|150|Nilou,Yae Miko,Alhaitham
+Alhaitham|D|15026,15025|M/X/C|130|Nahida,Kuki Shinobu,Xingqiu,Yae Miko,Furina
+Dehya|S,P|15017,15025|H,E/H,X/C|150|Mualani,Ganyu
+Mika|H,B|15007,14004|H,E/H/+|180|Eula,Razor
+Kaveh|D|15028,15026|M/M/M|140|Nilou,Nahida,Xingqiu
+Baizhu|H,P,B|15025,15017|H,E/H/+,H|180|Cyno,Nilou,Neuvillette,Tighnari,Yae Miko
+Lynette|B,S|15002|E,A/X/C|180|Furina,Lyney
+Lyney|D|15031,15003|A/X/C|110|Bennett,Xiangling,Chevreuse,Zhongli,Xilonen
+Freminet|D|15018,14001|A/F/C|120|Fischl,Mika,Yae Miko
+Wriothesley|D|15031,14001|A,M/X/C|130|Shenhe,Furina,Durin,Bennett,Xiangling,Escoffier
+Neuvillette|D|15031,15029|H/X/C|120|Furina,Kaedehara Kazuha,Zhongli,Baizhu,Fischl,Xilonen
+Charlotte|H,S|15007,15022|A,E/X,A/+,C|200|Kamisato Ayaka,Wriothesley,Shenhe
+Furina|B,S|15032|H,E/H,X/C|180|Neuvillette,Jean,Xianyun,Skirk,Escoffier,Xilonen
+Chevreuse|H,B|15007,15037|H,E/H/H,+|170|Raiden Shogun,Bennett,Fischl,Varesa,Mavuika,Iansan,Lyney
+Navia|D|15034,15007|A/X,A/C|130|Bennett,Xiangling,Xilonen,Furina,Zhongli,Albedo
+Gaming|D|15006,15031|A,M/X/C|120|Bennett,Furina,Xianyun,Xilonen,Xingqiu
+Xianyun|B,H|15002,15007|A,E/A/A,+|180|Xiao,Gaming,Furina,Diluc,Varesa
+Chiori|S|15032,15021|D/X/C|110|Navia,Arataki Itto,Noelle,Zhongli
+Sigewinne|H,S|15032,15022|H/H,X/+,C|110|Furina,Yelan,Fischl
+Arlecchino|D|15035|A/X/C|110|Bennett,Yelan,Xingqiu,Kaedehara Kazuha,Xilonen,Citlali,Chevreuse
+Sethos|D|15003|M,A/X/C|130|Nahida,Fischl,Zhongli,Furina
+Clorinde|D|15035,15005|A/X/C|110|Fischl,Nahida,Furina,Chevreuse,Xilonen
+Emilie|S|15036,15025|A/X/C|110|Kinich,Dehya,Bennett,Mavuika
+Kachina|S,B|15037|D/X/C|130|Mualani,Chasca,Navia
+Kinich|D|15038,15036|A/X/C|130|Emilie,Mavuika,Bennett,Xiangling,Traveler (Pyro)
+Mualani|D|15038|H,M/X/C|110|Mavuika,Citlali,Xilonen,Candace,Emilie,Nahida
+Xilonen|B,H|15037|D,E/D/D,+|140|Mavuika,Furina,Arlecchino,Mualani,Navia,Chasca,Neuvillette
+Chasca|D|15038|A/A,X/C|120|Ororon,Bennett,Furina,Citlali,Mavuika,Faruzan
+Ororon|S,B|15037,15032|E,A/X/C|140|Chasca,Flins,Ineffa,Mavuika,Clorinde
+Mavuika|D,S|15038|A,M/X/C|100|Citlali,Xilonen,Bennett,Iansan,Durin
+Citlali|P,B|15037,10007|M/M/M|150|Mavuika,Mualani,Xilonen,Arlecchino,Skirk
+Lan Yan|P,B|15002,15017|A/A/A|170|Klee,Mavuika
+Yumemizuki Mizuki|B,H|15002|M/M/M|140|Fischl,Nahida,Furina
+Iansan|B,H|15037,15007|A,E/A/A,+|160|Varesa,Mavuika,Raiden Shogun,Chevreuse,Flins
+Varesa|D|15038,15039|A/X/C|120|Iansan,Chevreuse,Xianyun,Mavuika,Bennett
+Escoffier|S,H,B|15032,15007|A,E/X/C|140|Skirk,Shenhe,Furina,Kamisato Ayaka,Wriothesley
+Ifa|H,B|15002,15037|M/M/M|140|Ororon,Mavuika,Mualani
+Skirk|D|15040,14001|A/X/C|100|Escoffier,Furina,Shenhe,Citlali,Yelan
+Dahlia|P,B|15007,15017|H,E/H/H|180|Skirk,Mavuika,Arlecchino
+Ineffa|S,P|15043,15026|A/A,X/C|120|Flins,Columbina,Aino,Sucrose,Furina
+Lauma|B,S|15042,15025|M/M/M|160|Nefer,Nilou,Columbina,Aino,Kuki Shinobu
+Flins|D|15041|A/A,X/C|130|Ineffa,Columbina,Sucrose,Aino,Iansan,Ororon
+Aino|S,B|15042,15032|M,E/M,X/M,C|160|Nefer,Flins,Lauma,Ineffa
+Nefer|D|15041|M/M,X/C|120|Lauma,Columbina,Nahida,Aino
+Durin|S,B|15045,15007,15044|A,E/X/C|180|Venti,Klee,Varka,Mavuika,Fischl,Albedo
+Jahoda|H,B|15002,15042|E,A/A/+|170|Flins,Nefer,Ineffa
+Columbina|S,B|15043,15042|H/H,X/C|140|Flins,Nefer,Zibai,Lauma,Ineffa
+Zibai|D|15041,15034|D/D,X/C|110|Columbina,Illuga,Linnea,Albedo,Gorou,Zhongli
+Illuga|B,S|15042,15007|M/M,X/M,C|180|Zibai,Columbina,Navia,Arataki Itto
+Varka|D|15044|A/X/C|120|Durin,Nicole,Venti,Prune,Bennett,Furina
+Lohen|D|15044,14001,15040|A/X/C|120|Nicole,Durin,Mona,Shenhe,Escoffier,Venti
+Linnea|H,S,B|15042,15021|D/D/C,+|140|Zibai,Columbina,Illuga
+Nicole|B,P|15045,15017|A/A/A|160|Varka,Lohen,Durin,Klee,Vesna
+Prune|B,S|15002,15045|A,E/A,X/C|180|Varka,Vesna,Durin,Klee
+Sandrone|D|15046,15049|A/A/C|120|Odette,Yae Miko,Danica,Anastasya,Mitya,Alyosha
+Alyosha|S,H|15046,15007|E,A/X/C|200|Sandrone,Odette,Danica,Anastasya
+Odette|S|15048,15046|A/A/C|130|Sandrone,Danica,Yae Miko,Vesna,Mitya,Vodyanitsa
+Vodyanitsa|H,B|15017,15033|H/H/+,H|140|Vesna,Odette,Anastasya,Skirk
+Vesna|D|15047|A,M/A,X/C|120|Odette,Vodyanitsa,Nicole,Anastasya,Faruzan
+Mitya|S,B|15046,10007|M/M,X/C,M|130|Sandrone,Odette,Danica,Anastasya
+Valeriy|S,P|15017,15046|A/A,X/C|150|Odette,Sandrone,Danica,Anastasya
+Danica|D,S,B|15046,15048|A/A,X/C|130|Odette,Sandrone,Mitya,Anastasya,Alyosha
+Anastasya|S,D,B|15048,15049|A/A,X/C|130|Danica,Sandrone,Vesna,Vodyanitsa,Mitya,Odette,Yae Miko,Alyosha

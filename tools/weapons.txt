@@ -1,0 +1,132 @@
+# name | best weapon | best free weapon (forged, fished, quest reward or 3 star; no wishes, shop or battle pass)
+Kamisato Ayaka|Mistsplitter Reforged|Amenoma Kageuchi
+Jean|Freedom-Sworn|Amenoma Kageuchi
+Traveler (Anemo)|Freedom-Sworn|Sapwood Blade
+Traveler (Cryo)|Exaiphanes Blade|Emberwell
+Traveler (Dendro)|Exaiphanes Blade|Sapwood Blade
+Traveler (Electro)|Skyward Blade|Sapwood Blade
+Traveler (Geo)|Exaiphanes Blade|Fleuve Cendre Ferryman
+Traveler (Hydro)|Exaiphanes Blade|Fleuve Cendre Ferryman
+Traveler (Pyro)|Skyward Blade|Sapwood Blade
+Kaeya|Skyward Blade|Fleuve Cendre Ferryman
+Xingqiu|Primordial Jade Cutter|Fleuve Cendre Ferryman
+Bennett|Skyward Blade|Sapwood Blade
+Qiqi|Skyward Blade|Amenoma Kageuchi
+Albedo|Uraku Misugiri|Harbinger of Dawn
+Keqing|Mistsplitter Reforged|Harbinger of Dawn
+Kaedehara Kazuha|Freedom-Sworn|Iron Sting
+Kirara|Key of Khaj-Nisut|Serenity's Call
+Kuki Shinobu|Freedom-Sworn|Iron Sting
+Kamisato Ayato|Haran Geppaku Futsu|Amenoma Kageuchi
+Nilou|Key of Khaj-Nisut|Iron Sting
+Layla|Key of Khaj-Nisut|Serenity's Call
+Alhaitham|Light of Foliar Incision|Iron Sting
+Lynette|Skyward Blade|Fleuve Cendre Ferryman
+Furina|Splendor of Tranquil Waters|Fleuve Cendre Ferryman
+Chiori|Uraku Misugiri|Harbinger of Dawn
+Clorinde|Absolution|Finale of the Deep
+Xilonen|Peak Patrol Song|Flute of Ezpitzal
+Skirk|Azurelight|Finale of the Deep
+Dahlia|Key of Khaj-Nisut|Serenity's Call
+Durin|Athame Artis|Fleuve Cendre Ferryman
+Zibai|Lightbearing Moonshard|Harbinger of Dawn
+Valeriy|Athame Artis|Emberwell
+Vesna|Beyond the Chrysalis|Emberwell
+Odette|Whitelake Frostfeather|Emberwell
+Diluc|Wolf's Gravestone|Earth Shaker
+Razor|Wolf's Gravestone|Prototype Archaic
+Beidou|Beacon of the Reed Sea|Katsuragikiri Nagamasa
+Noelle|Redhorn Stonethresher|Whiteblind
+Chongyun|Wolf's Gravestone|Katsuragikiri Nagamasa
+Xinyan|Wolf's Gravestone|Katsuragikiri Nagamasa
+Eula|Song of Broken Pines|Snow-Tombed Starsilver
+Sayu|Skyward Pride|Katsuragikiri Nagamasa
+Arataki Itto|Redhorn Stonethresher|Whiteblind
+Dori|Skyward Pride|Katsuragikiri Nagamasa
+Dehya|Beacon of the Reed Sea|Earth Shaker
+Kaveh|Skyward Pride|Master Key
+Freminet|Song of Broken Pines|Snow-Tombed Starsilver
+Navia|Verdict|Tidal Shadow
+Gaming|Beacon of the Reed Sea|Earth Shaker
+Kinich|Fang of the Mountain King|Earth Shaker
+Mavuika|A Thousand Blazing Suns|Earth Shaker
+Aino|Skyward Pride|Master Key
+Varka|Gest of the Mighty Wolf|Prototype Archaic
+Sandrone|A Teaspoon of Transcendence|Blade of Atonement
+Danica|Torrents of Spring|Blade of Atonement
+Xiangling|Engulfing Lightning|"The Catch"
+Xiao|Primordial Jade Winged-Spear|White Tassel
+Zhongli|Vortex Vanquisher|Black Tassel
+Rosaria|Engulfing Lightning|"The Catch"
+Hu Tao|Staff of Homa|White Tassel
+Thoma|Engulfing Lightning|Rightful Reward
+Raiden Shogun|Engulfing Lightning|"The Catch"
+Shenhe|Calamity Queller|Prototype Starglitter
+Yun Jin|Engulfing Lightning|Footprint of the Rainbow
+Cyno|Staff of the Scarlet Sands|White Tassel
+Candace|Engulfing Lightning|Rightful Reward
+Yaoyao|Engulfing Lightning|Rightful Reward
+Mika|Engulfing Lightning|Rightful Reward
+Chevreuse|Staff of Homa|Black Tassel
+Arlecchino|Crimson Moon's Semblance|White Tassel
+Emilie|Lumidouce Elegy|White Tassel
+Kachina|Staff of Homa|Footprint of the Rainbow
+Iansan|Calamity Queller|Prototype Starglitter
+Escoffier|Symphonist of Scents|Prototype Starglitter
+Ineffa|Fractured Halo|Prospector's Shovel
+Flins|Bloodsoaked Ruins|Prospector's Shovel
+Illuga|Engulfing Lightning|Kitain Cross Spear
+Lohen|Disaster and Remorse|White Tassel
+Alyosha|Engulfing Lightning|Song of the Vigil
+Amber|Elegy for the End|Sharpshooter's Oath
+Venti|Elegy for the End|Snare Hook
+Fischl|Polar Star|Song of Stillness
+Tartaglia|Polar Star|Prototype Crescent
+Ganyu|Amos' Bow|Prototype Crescent
+Diona|Elegy for the End|Recurve Bow
+Yoimiya|Thundering Pulse|Slingshot
+Gorou|Elegy for the End|Recurve Bow
+Kujou Sara|Elegy for the End|Prototype Crescent
+Yelan|Aqua Simulacra|Recurve Bow
+Aloy|Polar Star|Prototype Crescent
+Collei|Elegy for the End|Snare Hook
+Tighnari|Hunter's Path|Prototype Crescent
+Faruzan|Elegy for the End|Slingshot
+Lyney|The First Great Magic|Song of Stillness
+Sigewinne|Silvershower Heartstrings|Recurve Bow
+Sethos|Hunter's Path|Prototype Crescent
+Chasca|Astral Vulture's Crimson Plumage|Chain Breaker
+Ororon|Astral Vulture's Crimson Plumage|Chain Breaker
+Jahoda|Elegy for the End|Snare Hook
+Linnea|Golden Frostbound Oath|Sharpshooter's Oath
+Anastasya|Silverdawn|Covenant of Frost and Snow
+Lisa|A Thousand Floating Dreams|Mappa Mare
+Barbara|Everlasting Moonglow|Prototype Amber
+Ningguang|Skyward Atlas|Twin Nephrite
+Klee|Lost Prayer to the Sacred Winds|Twin Nephrite
+Mona|Skyward Atlas|Thrilling Tales of Dragon Slayers
+Sucrose|A Thousand Floating Dreams|Thrilling Tales of Dragon Slayers
+Yanfei|Lost Prayer to the Sacred Winds|Twin Nephrite
+Sangonomiya Kokomi|Everlasting Moonglow|Prototype Amber
+Yae Miko|Kagura's Verity|Flowing Purity
+Shikanoin Heizou|Kagura's Verity|Twin Nephrite
+Nahida|A Thousand Floating Dreams|Fruit of Fulfillment
+Wanderer|Tulaytullah's Remembrance|Twin Nephrite
+Baizhu|Jadefall's Splendor|Prototype Amber
+Wriothesley|Cashflow Supervision|Flowing Purity
+Neuvillette|Tome of the Eternal Flow|Prototype Amber
+Charlotte|Skyward Atlas|Thrilling Tales of Dragon Slayers
+Xianyun|Crane's Echoing Call|Hakushin Ring
+Mualani|Surf's Up|Ring of Yaxche
+Citlali|Starcaller's Watch|Thrilling Tales of Dragon Slayers
+Lan Yan|Skyward Atlas|Thrilling Tales of Dragon Slayers
+Yumemizuki Mizuki|Sunny Morning Sleep-In|Hakushin Ring
+Varesa|Vivid Notions|Flowing Purity
+Ifa|Sunny Morning Sleep-In|Hakushin Ring
+Lauma|Nightweaver's Looking Glass|Blackmarrow Lantern
+Nefer|Reliquary of Truth|Blackmarrow Lantern
+Columbina|Nocturne's Curtain Call|Prototype Amber
+Nicole|Angelos' Heptades|Flowing Purity
+Prune|Skyward Atlas|Echoes of the Heart
+Mitya|Starsealed Edict|Echoes of the Heart
+Vodyanitsa|Hymn of the Maelstrom|Prototype Amber

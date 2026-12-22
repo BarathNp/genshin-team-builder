@@ -1,0 +1,12 @@
+# Personal: your characters, UID and builds
+save*.json
+*.xlsx
+
+# Made or downloaded again by the app and tools
+cache/
+raw/
+__pycache__/
+*.zip
+
+# Local tool settings
+.claude/

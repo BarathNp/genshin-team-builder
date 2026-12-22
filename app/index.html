@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Noobmaster's Team Builder</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1><svg class="logo" role="img" aria-label="Noobmaster" viewBox="0 20 190 160.3"><path d="M100 60 L156 140 V44 Q156 30 138 27 V20 H190 V27 Q172 30 172 44 V180 H164 L100 100 Z" fill="#22D3EE"/><path d="M60 20h20.3v20.3h-20.3zM60 40h20.3v20.3h-20.3zM60 60h20.3v20.3h-20.3zM80 40h20.3v20.3h-20.3zM80 60h20.3v20.3h-20.3zM80 80h20.3v20.3h-20.3zM0 60h20.3v20.3h-20.3zM0 120h20.3v20.3h-20.3z" fill="#3560FF"/><path d="M20 20h20.3v20.3h-20.3zM40 20h20.3v20.3h-20.3zM20 40h20.3v20.3h-20.3zM40 40h20.3v20.3h-20.3zM40 60h20.3v20.3h-20.3zM20 80h20.3v20.3h-20.3zM40 80h20.3v20.3h-20.3zM20 100h20.3v20.3h-20.3zM40 100h20.3v20.3h-20.3zM40 120h20.3v20.3h-20.3zM20 140h20.3v20.3h-20.3zM40 140h20.3v20.3h-20.3zM20 160h20.3v20.3h-20.3zM40 160h20.3v20.3h-20.3zM0 160h20.3v20.3h-20.3zM60 160h20.3v20.3h-20.3z" fill="#22D3EE"/></svg>Team Builder</h1>
+  <nav id="modes" aria-label="Mode"></nav>
+  <form id="uidForm">
+    <label for="uid">UID</label>
+    <input id="uid" inputmode="numeric" autocomplete="off" placeholder="e.g. 618285856">
+    <button>Import showcase</button>
+  </form>
+  <button id="allMine">Add all my characters</button>
+  <p id="status" role="status"></p>
+</header>
+<div id="newbar" role="status" hidden></div>
+<div id="shell">
+  <main>
+    <section id="rot" aria-label="Rotation"></section>
+    <section id="team" aria-label="Your team"></section>
+    <section id="cmp" aria-label="Compare two characters"></section>
+    <div id="teamBar">
+      <div id="tier" class="seg" role="group" aria-label="Fill slots with"></div>
+      <button id="fill" class="primary">Fill open slots</button>
+      <button id="clear">Clear team</button>
+      <label class="check"><input type="checkbox" id="ownedOnly"> Only suggest characters I own</label>
+      <span class="grow"></span>
+      <form id="saveForm"><input id="saveName" aria-label="Team name" placeholder="Team name" maxlength="40"><button>Save team</button></form>
+    </div>
+    <div id="saved"></div>
+    <section id="seq" aria-label="Rotation steps"></section>
+    <div class="cols">
+      <section id="why" aria-label="How the team works"></section>
+      <section id="build" aria-label="Character build"></section>
+    </div>
+    <section id="myList" aria-label="My characters"></section>
+  </main>
+</div>
+<dialog id="choose" aria-labelledby="chooseT">
+  <div class="dhead"><h2 id="chooseT">Choose a character</h2><button data-choosex aria-label="Close">✕</button></div>
+  <input id="q" type="search" placeholder="Search characters" aria-label="Search characters" autocomplete="off">
+  <div id="sf" class="chips" role="group" aria-label="Show"></div>
+  <div id="elf" class="chips" role="group" aria-label="Element"></div>
+  <div id="mark" hidden></div>
+  <div id="roster"></div>
+</dialog>
+<dialog id="info" aria-labelledby="infoT"><div id="infoBody"></div></dialog>
+<dialog id="wdlg" aria-labelledby="wdT">
+  <div class="dhead"><h2 id="wdT">Weapons you own</h2><button data-wdx aria-label="Close">✕</button></div>
+  <p class="mute small">Tap every weapon you have, then set its refinement.</p>
+  <input id="wq" type="search" placeholder="Search weapons" aria-label="Search weapons" autocomplete="off">
+  <div id="wt" class="chips" role="group" aria-label="Weapon type"></div>
+  <div id="wlist"></div>
+  <button data-wdx class="primary">Done</button>
+</dialog>
+<dialog id="wish" aria-labelledby="wishT">
+  <div class="dhead"><h2 id="wishT">Import wish history</h2><button data-wishx aria-label="Close">✕</button></div>
+  <p class="mute small">Export your wishes to Excel on paimon.moe, then pick that .xlsx file here. Nothing changes until you press Add, and the file stays on this computer.</p>
+  <input type="file" id="wishFile" accept=".xlsx" aria-label="Wish history file">
+  <p id="wishMsg" role="status"></p>
+  <div id="wishOut"></div>
+  <p class="mute small">Free characters and crafted or event weapons are not in a wish history. Add those with +.</p>
+  <button id="wishAdd" class="primary" hidden></button>
+</dialog>
+<dialog id="fast" aria-labelledby="fastT">
+  <div class="dhead"><h2 id="fastT">Set constellations</h2><button data-fastx aria-label="Close">✕</button></div>
+  <p class="mute small">Tap how many each character has. Anyone not set counts as C0 in suggestions.</p>
+  <div id="fastList"></div>
+  <div class="row2"><button id="fastRest"></button><button data-fastx class="primary">Done</button></div>
+</dialog>
+<dialog id="mine" aria-labelledby="mineT">
+  <div class="dhead"><h2 id="mineT">Add all my characters</h2><button id="mineX" aria-label="Close">✕</button></div>
+  <p class="mute small">The game only shares the characters in your showcase, so a UID can't bring in everyone. Pick one of these instead.</p>
+  <h3>Tap the ones you own</h3>
+  <p class="small">Quick and needs nothing else. You get suggested gear, not your real gear.</p>
+  <button id="markStart" class="primary">Start tapping</button>
+  <h3>Import your wish history</h3>
+  <p class="small">Brings in everyone you wished for, with constellations, and your wished weapons.</p>
+  <button data-wish>Import wish history</button>
+  <h3>Import a scan file</h3>
+  <p class="small">Brings in every character with levels, constellations, weapons and artifacts. Works with any scanner that exports the GOOD format.</p>
+  <div class="row2"><input type="file" id="good" accept=".json,.good,application/json" aria-label="Scan file"></div>
+  <textarea id="goodText" rows="3" aria-label="Paste scan text" placeholder="Or paste the exported text here"></textarea>
+  <button id="goodGo">Import pasted text</button>
+  <p id="goodMsg" class="small" role="status"></p>
+</dialog>
+<script src="data.js"></script>
+<script src="new.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

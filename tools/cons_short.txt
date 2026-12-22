@@ -1,0 +1,651 @@
+# Short constellation texts. number | what it does | how to trigger it. C3 and C5 are written automatically.
+@Kamisato Ayaka
+1|Skill comes back a little sooner|Hit with Normal or Charged Attacks
+2|Two small extra storms|Use Burst
+4|Enemies lose 30% defense for 6s|Hit them with Burst
+6|One Charged Attack deals 298% more damage|Ready every 10s, then use a Charged Attack
+@Jean
+1|Skill pulls faster and hits 40% harder|Hold Skill for over 1s
+2|Team moves and attacks 15% faster for 15s|Jean picks up an energy particle
+4|Enemies lose 40% Anemo resistance|Enemies stand in her Burst field
+6|You take 35% less damage|Stand in her Burst field
+@Lisa
+1|Up to 10 energy back|Hold Skill and hit enemies, 2 energy each
+2|25% more DEF and harder to interrupt|While holding Skill
+4|Burst fires up to 3 bolts per strike|Use Burst
+6|Nearby enemies get 3 Conductive stacks, so hold Skill hits hard at once|Switch to Lisa, every 5s
+@Traveler (Anemo)
+1|Pulls in nearby enemies|Use Skill
+2|16% more Energy Recharge|Always on
+4|10% less damage taken|While using Skill
+6|Enemies lose 20% Anemo resistance, and 20% of the absorbed element|Hit them with Burst
+@Traveler (Cryo)
+1|5 energy back, up to twice a second|Traveler deals Stellar reaction damage
+2|Active character gets 60 Elemental Mastery, or 120 with Stellar reactions|Skill's ice crystals hit
+4|Skill lasts 25% longer|Use Skill
+6|Teammates deal up to 40% more Stellar reaction damage for 15s|Use Burst with Frostglow stacks, 5% each
+@Traveler (Dendro)
+1|3.5 energy back|Hit with Skill
+2|Burst lasts 3s longer|Use Burst
+4|Burst buff starts with 5 more stacks|Hit the Burst lamp with Hydro, Electro or Pyro
+6|12% more Dendro damage, plus 12% for the element that touched the lamp|Stand in the Burst area
+@Traveler (Electro)
+1|Skill can make 3 energy amulets|Hit with Skill
+2|Enemies lose 15% Electro resistance for 8s|Burst lightning hits
+4|Amulets give double energy|Pick one up below 35% energy
+6|Every third Burst strike does double damage and gives 1 energy|During Burst
+@Traveler (Geo)
+1|10% CRIT Rate and harder to interrupt|Stand inside the Burst walls
+2|The rock explodes for Skill damage again|The Skill rock breaks
+4|Up to 25 energy back|Burst hits enemies, 5 energy each
+6|Burst walls last 5s longer, Skill rock 10s longer|Use Burst or Skill
+@Traveler (Hydro)
+1|2 energy back|Pick up a droplet from hold Skill
+2|Burst bubble moves slower and lasts 3s longer|Use Burst
+4|A small shield that refills|Use Skill; hold Skill droplets refill it
+6|Heals the most hurt teammate for 6% of their HP|Pick up a droplet from hold Skill
+@Traveler (Pyro)
+1|Active character deals 6% more damage, 15% if in Nightsoul|While the Skill is active
+2|Up to 28 Nightsoul points back|Team triggers Pyro reactions within 12s of Skill
+4|20% more Pyro damage for 9s|Use Burst
+6|All attacks become Pyro and gain 40% CRIT damage|While Traveler is in Nightsoul
+@Barbara
+1|1 energy every 10s|Always on
+2|Active character deals 15% more Hydro damage; Skill recharges 15% faster|While Skill is active
+4|Up to 5 energy back|Charged Attack hits enemies, 1 energy each
+6|Revives a fallen teammate at full HP|Automatic while Barbara is off-field, every 15 min
+@Kaeya
+1|15% more CRIT Rate on Normal and Charged Attacks|Enemy is affected by Cryo
+2|Burst lasts 2.5s longer per kill, up to 15s|Defeat enemies during Burst
+4|A shield worth 30% of his HP|Automatic below 20% HP, every 60s
+6|One more icicle and 15 energy back|Use Burst
+@Diluc
+1|15% more damage|Enemy is above 50% HP
+2|10% ATK and 5% attack speed, up to 3 times|Diluc takes damage
+4|Next Skill hit deals 40% more damage|Leave about 2s between Skill uses
+6|Next 2 Normal Attacks are 30% stronger and faster|Use Skill, then attack
+@Razor
+1|10% more damage for 8s|Pick up an energy particle
+2|10% more CRIT Rate|Enemy is below 30% HP
+4|Enemies lose 15% defense for 7s|Tap Skill and hit
+6|Extra lightning for 100% ATK, plus a sigil outside Burst|Normal Attack, every 10s
+@Amber
+1|A second weak arrow per aimed shot|Use aimed shots
+2|Bunny explodes for 200% more damage|Hit its foot with a fully charged shot
+4|One more Skill use, 20% faster recharge|Always on
+6|Team gets 15% ATK and moves faster for 10s|Use Burst
+@Venti
+1|Two extra weak arrows per aimed shot|Use aimed shots
+2|Enemies lose 12% Anemo and Physical resistance, 24% while airborne|Hit with Skill
+4|25% more Anemo damage for 10s|Pick up an energy particle
+6|Enemies lose 20% Anemo resistance, and 20% of the absorbed element|Hit them with Burst
+@Xiangling
+1|Enemies lose 15% Pyro resistance for 6s|Guoba hits them
+2|A small Pyro explosion|Finish a Normal Attack combo
+4|Burst lasts 40% longer|Use Burst
+6|Team deals 15% more Pyro damage|While her Burst is spinning
+@Beidou
+1|A shield for 15s|Use Burst
+2|Burst lightning jumps to 2 more enemies|While Burst is active, against groups
+4|Normal Attacks add 20% Electro damage for 10s|Beidou gets hit
+6|Nearby enemies lose 15% Electro resistance|While Burst is active
+@Xingqiu
+1|One more rain sword|Use Skill or Burst
+2|Burst lasts 3s longer; enemies lose 15% Hydro resistance|Use Burst; the rain swords hit
+4|Skill hits 50% harder|Use Skill while Burst is active
+6|Every third sword wave is far stronger and gives 3 energy|Normal Attack while Burst is active
+@Xiao
+1|One more Skill use|Always on
+2|25% more Energy Recharge|While Xiao is off-field
+4|Double DEF|Automatic below 50% HP
+6|A free Skill use|Hit 2 or more enemies with one plunge during Burst
+@Ningguang
+1|Normal Attacks hit an area|Always on
+2|Skill is ready again at once|Her screen breaks, every 6s
+4|Team resists elements 10% more|Stand near her screen
+6|7 Star Jades for a strong Charged Attack|Use Burst
+@Klee
+1|Random extra sparks|Attack or use Skill
+2|Enemies lose 23% defense for 10s|Skill mines hit them
+4|A big Pyro explosion, 555% ATK|Switch Klee out during her Burst
+6|Team gets 3 energy every 3s and 10% more Pyro damage|Use Burst; energy flows while it lasts
+@Zhongli
+1|Two pillars at once|Tap Skill twice
+2|Gives the shield without hold Skill|Use Burst
+4|Burst is bigger and petrifies 2s longer|Use Burst
+6|40% of damage taken becomes healing|The shield gets hit
+@Fischl
+1|Oz still helps her attacks, for 22% ATK|Fischl attacks while Oz is away
+2|Skill hits harder in a bigger area|Use Skill
+4|222% ATK extra damage, then heals her 20%|Use Burst
+6|Oz stays 2s longer and attacks with your active character|Oz is out and your character attacks
+@Bennett
+1|ATK buff is 20% bigger and works at any HP|Stand in his Burst
+2|30% more Energy Recharge|Bennett is below 70% HP
+4|An extra hit on the charged Skill|Hold Skill briefly, then Normal Attack
+6|15% more Pyro damage and Pyro weapons|Sword, claymore or polearm users stand in his Burst
+@Tartaglia
+1|Skill recharges 20% faster|Always on
+2|4 energy back|Defeat an enemy marked with Riptide
+4|Extra Riptide hit every 4s|While enemies are marked with Riptide
+6|Skill is ready again|Use Burst in melee, then return to the bow
+@Noelle
+1|Her attacks always heal the team|Attack with Skill and Burst both active
+2|Charged Attacks cost 20% less stamina, hit 15% harder|Use Charged Attacks
+4|Geo explosion for 400% ATK|Her shield breaks or runs out
+6|A huge ATK boost from 50% of her DEF; kills extend Burst|Use Burst
+@Qiqi
+1|2 energy back|Her Skill hits a talisman-marked enemy
+2|15% more attack damage|Enemy is affected by Cryo
+4|Marked enemies deal less, 20% lower ATK|Mark them with Burst
+6|Revives fallen teammates at half HP|Use Burst, every 15 min
+@Chongyun
+1|Three ice blades, 50% ATK each|Finish a Normal Attack combo
+2|Skills and Bursts recharge 15% faster|Use them inside his Skill field
+4|1 energy back|Hit a Cryo-affected enemy, every 2s
+6|One more blade, and 15% more damage to weaker enemies|Use Burst
+@Ganyu
+1|Enemies lose 15% Cryo resistance for 6s, and 2 energy back|Hit with a fully charged arrow
+2|One more Skill use|Always on
+4|Enemies take 5% to 25% more damage, growing over time|Keep them inside her Burst
+6|Next charged arrow is instant|Use Skill, then shoot within 30s
+@Albedo
+1|1.2 energy back|Each blossom from his Skill
+2|Burst gets far stronger, up to 4 stacks|Collect Skill blossoms, then use Burst
+4|Plunges deal 30% more damage|Active character stands in the Skill field
+6|17% more damage|Stand in the Skill field with a Crystallize shield or Moondrifts nearby
+@Diona
+1|15 energy back|Her Burst ends
+2|15% stronger Skill and shield, and a small shield for co-op partners|Hit with Skill
+4|Aimed shots charge 60% faster|Diona stands in her Burst
+6|200 Elemental Mastery above half HP, or 30% more healing below|Stand in her Burst
+@Mona
+1|Hydro reactions are 15% stronger for 8s|Hit an enemy marked by her Burst
+2|20% chance of a free Charged Attack|Normal Attack, every 5s
+4|15% more CRIT Rate for everyone|Hit an enemy marked by her Burst
+6|Next Charged Attack is up to 180% stronger|Sprint first, up to 3s
+@Keqing
+1|Electro damage at both ends of her blink|Use Skill again to blink
+2|50% chance of an extra particle|Attack an Electro-affected enemy, every 5s
+4|25% ATK for 10s|Keqing triggers an Electro reaction
+6|Up to 24% more Electro damage|Use a Normal, Charged, Skill and Burst, 6% each
+@Sucrose
+1|One more Skill use|Always on
+2|Burst lasts 2s longer|Use Burst
+4|Skill recharges 1-7s sooner|Land 7 Normal or Charged hits
+6|Team deals 20% more damage of the absorbed element|Her Burst absorbs Pyro, Hydro, Electro or Cryo
+@Xinyan
+1|Attacks 12% faster for 5s|Land a CRIT
+2|Burst always CRITs and gives her best shield|Use Burst
+4|Enemies lose 15% Physical resistance for 12s|Hit with Skill
+6|Charged Attacks cost 30% less stamina and use her DEF|Use Charged Attacks
+@Rosaria
+1|Attacks 10% faster and stronger for 4s|Land a CRIT
+2|Burst lasts 4s longer|Use Burst
+4|5 energy back|Skill lands a CRIT
+6|Enemies lose 20% Physical resistance for 10s|Hit them with Burst
+@Hu Tao
+1|Charged Attacks cost no stamina|While her Skill is active
+2|Blood Blossoms hit harder, and Burst applies them too|Charged Attack during Skill, or use Burst
+4|Teammates get 12% CRIT Rate for 15s|Defeat a Blood Blossom enemy
+6|Survives a deadly hit, then 100% CRIT Rate for 10s|Automatic below 25% HP, every 60s
+@Kaedehara Kazuha
+1|Skill is ready again|Use Burst
+2|200 Elemental Mastery for Kazuha and the active character|Stand in his Burst field
+4|3 or 4 energy back|Use Skill below 45 energy
+6|His attacks turn Anemo and scale with Elemental Mastery for 5s|Use Skill or Burst
+@Yanfei
+1|Charged Attacks cost less stamina and are hard to interrupt|Collect Scarlet Seals first
+2|20% more CRIT Rate on Charged Attacks|Enemy is below 50% HP
+4|A shield worth 45% of her HP for 15s|Use Burst
+6|Holds one more Scarlet Seal|Always on
+@Yoimiya
+1|Burst mark lasts 4s longer; kills give 20% ATK|Use Burst, then defeat the marked enemy
+2|25% more Pyro damage for 6s|Land a Pyro CRIT
+4|Skill recharges 1.2s sooner|Her Burst mark explodes
+6|50% chance of an extra arrow|Normal Attack during Skill
+@Thoma
+1|Skill and Burst recharge 3s sooner|A teammate with his shield gets hit, every 20s
+2|Burst lasts 3s longer|Use Burst
+4|15 energy back|Use Burst
+6|Team's Normal, Charged and Plunging Attacks hit 15% harder for 6s|Gain or refresh his shield
+@Eula
+1|30% more Physical damage for 6-18s|Hold Skill to spend stacks
+2|Hold Skill recharges as fast as tap|Hold Skill
+4|Burst sword deals 25% more|Enemy is below 50% HP
+6|Burst sword starts with 5 stacks and fills faster|Use Burst, then attack
+@Raiden Shogun
+1|Her Burst charges up faster|Teammates use Bursts, best with Electro
+2|Her attacks ignore 60% of defense|During Burst
+4|Teammates get 30% ATK for 10s|Her Burst ends
+6|Teammates' Bursts recharge up to 5s sooner|Hit enemies during her Burst
+@Sayu
+1|Her daruma heals and attacks at the same time|Use Burst
+2|Up to 66% more kick damage|Hold Skill longer
+4|1.2 energy back|Sayu triggers a Swirl, every 2s
+6|Daruma damage and healing grow with Elemental Mastery|Use Burst
+@Sangonomiya Kokomi
+1|An extra fish for 30% of her HP|Finish a Normal Attack combo during Burst
+2|More healing|The healed character is at or below 50% HP
+4|Attacks 10% faster, 0.8 energy per hit|Normal Attack during Burst
+6|40% more Hydro damage for 4s|During Burst, attacks heal someone at or above 80% HP
+@Gorou
+1|Skill recharges 2s sooner|A teammate deals Geo damage in his field
+2|Burst lasts up to 3s longer|Pick up Crystallize shards or trigger Lunar-Crystallize
+4|Burst also heals the active character|Have 2 or more Geo characters
+6|10%, 20% or 40% more Geo CRIT damage for 12s|Use Skill or Burst with 1, 2 or 3 Geo characters
+@Kujou Sara
+1|Skill recharges 1s sooner|Her ATK buff lands or hits, every 3s
+2|Leaves a second, weaker feather, so buffing is easier|Use Skill
+4|Burst drops 6 small strikes|Use Burst
+6|60% more Electro CRIT damage|The character has Sara's ATK buff
+@Arataki Itto
+1|Starts Burst with 2 stacks and gains 3 more|Use Burst
+2|Up to 18 energy back and faster Burst|Use Burst with Geo teammates, best with 3
+4|Team gets 20% DEF and ATK for 10s|His Burst ends
+6|70% more Charged Attack CRIT damage, and half cost no stacks|Use Charged Attacks
+@Yae Miko
+1|8 energy back per totem|Use Burst with totems out
+2|Totems start stronger, go one level higher, reach 60% farther|Place totems with Skill
+4|Team deals 20% more Electro damage for 5s|Her totems hit
+6|Totems ignore 60% of defense|Always on
+@Shikanoin Heizou
+1|Attacks 15% faster and gets 1 Skill stack|Switch to Heizou, every 10s
+2|Burst pulls enemies in better|Use Burst
+4|Up to 13.5 energy back|Burst marks explode on enemies
+6|Skill gets 4% CRIT Rate per stack, 32% CRIT damage at full|Collect 4 stacks, then use Skill
+@Yelan
+1|One more Skill use|Always on
+2|An extra water arrow for 14% of her HP|Attack during her Burst, every 1.8s
+4|Team gets 10% max HP per enemy, up to 40%|Mark enemies with Skill
+6|Next 5 Normal Attacks become strong special shots|Use Burst, then attack with Yelan
+@Kirara
+1|Up to 4 more Burst mines|Use Burst; one per 8,000 HP
+2|Gives co-op partners a smaller shield|Run into them during hold Skill
+4|An extra Dendro hit for 200% ATK|Shielded character attacks, every 3.8s
+6|Team deals 12% more elemental damage for 15s|Use Skill or Burst
+@Shenhe
+1|One more Skill use|Always on
+2|Burst lasts 6s longer and gives 15% Cryo CRIT damage|Stand in her Burst
+4|Her Skill hits up to 250% harder|Let teammates use up her quills, then use Skill
+6|Normal and Charged hits don't use up quills|Attack with Cryo while quills are active
+@Yun Jin
+1|Skill recharges 18% faster|Always on
+2|Team's Normal Attacks hit 15% harder for 12s|Use Burst
+4|20% DEF for 12s|Yun Jin triggers Crystallize
+6|Normal Attacks are 12% faster|While her Burst buff is active
+@Kuki Shinobu
+1|Burst area is 50% bigger|Use Burst
+2|Healing ring lasts 3s longer|Use Skill
+4|A small extra Electro hit|Active character attacks with the ring on, every 5s
+6|Survives a deadly hit, and 150 Elemental Mastery below 25% HP|Automatic, every 60s
+@Kamisato Ayato
+1|Skill slashes deal 40% more|Enemy is at or below 50% HP
+2|50% more max HP, and one more stack|Hold 3 or more Skill stacks
+4|Team's Normal Attacks are 15% faster for 15s|Use Burst
+6|Two extra slashes for 450% ATK each|First slash after using Skill
+@Collei
+1|20% more Energy Recharge|While Collei is off-field
+2|3s of extra Dendro hits, 6s with a Dendro reaction|Use Skill
+4|Teammates get 60 Elemental Mastery for 12s|Use Burst
+6|An extra Dendro hit for 200% ATK|Hit with Skill
+@Dori
+1|One more Skill shot|Use Skill
+2|Extra shot for 50% ATK|Her Burst lamp heals someone
+4|50% more healing received, or 30% Energy Recharge|Linked character is below 50% HP or energy
+6|Her attacks turn Electro and heal the team for 3s|Use Skill, then Normal Attack
+@Tighnari
+1|15% more CRIT Rate on Charged Attacks|Always on
+2|20% more Dendro damage|Enemies stand in his Skill field
+4|Team gets 60 Elemental Mastery, 120 with a Dendro reaction|Use Burst
+6|Shots charge 0.9s faster with one more arrow|Use charged shots
+@Nilou
+1|Skill aura lasts 6s longer; its water moon hits 65% harder|Use Skill
+2|Enemies lose 35% Hydro and Dendro resistance for 10s|In a Hydro and Dendro only team, hit with Hydro and Bloom
+4|15 energy back, then Burst hits 50% harder|Third Skill dance step hits, then use Burst
+6|Up to 30% CRIT Rate and 60% CRIT damage|Build max HP, full at 50,000
+@Cyno
+1|Attacks 20% faster for 10s|Use Burst
+2|Up to 50% more Electro damage|Keep landing Normal Attacks
+4|Teammates get 3 energy, up to 5 times|Cyno triggers Electro reactions during Burst
+6|Extra bolts with his attacks|Use Burst, then Normal Attack; his timed Skill adds more
+@Candace
+1|Burst buff lasts 3s longer|Use Burst
+2|20% more max HP for 15s|Hit with Skill
+4|Hold Skill recharges as fast as tap|Hold Skill
+6|A Hydro wave for 15% of her HP|A teammate's elemental Normal Attack hits during her Burst
+@Nahida
+1|Burst counts one more Pyro, Electro and Hydro teammate|Use Burst
+2|Bloom and Burning can CRIT; Quicken lowers defense by 30%|React on enemies marked by her Skill
+4|100-160 Elemental Mastery for Nahida|Mark 1-4 enemies with Skill
+6|Up to 6 strong extra Dendro hits|Use Burst, then attack marked enemies with Nahida
+@Layla
+1|Shield is 20% stronger; co-op partners get a small one|Use Skill
+2|1 energy back per star|Skill's stars hit
+4|Team's Normal and Charged Attacks hit harder|Skill starts firing stars
+6|Stars and Burst deal 40% more, and stars form faster|Use Skill and Burst
+@Wanderer
+1|Attacks 10% faster while floating, with stronger wind arrows|While Skill is active
+2|Burst deals up to 200% more|Use Burst near the end of Skill, when points are low
+4|One extra random elemental buff|His Skill touches Pyro, Hydro, Electro or Cryo
+6|Every attack hits again for 40%, and he floats longer|Normal Attack while floating
+@Faruzan
+1|Two special arrows per Skill|Use Skill, then fire charged shots
+2|Burst lasts 6s longer|Use Burst
+4|2 to 4 energy back|Her vortex hits; more enemies give more
+6|40% more Anemo CRIT damage, and vortexes on their own|Active character deals damage during her Burst
+@Yaoyao
+1|15% more Dendro damage for 8s, and stamina|Stand near a bursting radish
+2|3 energy back|Radishes hit during her Burst
+4|Up to 120 Elemental Mastery for Yaoyao, 8s|Use Skill or Burst
+6|Up to 2 big radishes that hit and heal more|Use Skill
+@Alhaitham
+1|Skill recharges 1.2s sooner|Mirror attacks hit, every 1s
+2|50 Elemental Mastery, up to 4 times|He makes a mirror
+4|Teammates get 30 Elemental Mastery per mirror used; he gets 10% Dendro damage per mirror made|Use Burst
+6|3 mirrors after Burst; 10% CRIT Rate and 70% CRIT damage|Make mirrors when already full
+@Dehya
+1|20% more HP; Skill and Burst also use her HP|Always on
+2|Skill field lasts 6s longer, and hits harder if you are struck|Use Skill a second time
+4|1.5 energy and a little HP per hit|Hit with Burst punches
+6|Burst gets up to 60% CRIT damage and lasts up to 2s longer|Land CRITs during Burst
+@Mika
+1|Burst heals more often|Have his Skill buff on too
+2|One free stack of his Physical buff|Hit with Skill
+4|3 energy back, up to 5 times|His Burst heals someone
+6|60% more Physical CRIT damage, and one more buff stack|While his Skill buff is active
+@Kaveh
+1|More healing and Dendro resistance for 3s|Use Skill
+2|Attacks 15% faster|During Burst
+4|His Bloom cores burst for 60% more|Kaveh triggers Bloom
+6|Bursts all cores nearby and deals Dendro damage|Attack during Burst, every 3s
+@Baizhu
+1|One more Skill use|Always on
+2|An extra sprite that hits and heals a little|Active character attacks, every 5s
+4|Team gets 80 Elemental Mastery for 15s|Use Burst
+6|Skill always makes a shield; Burst hits use his HP|His Skill sprites hit
+@Lynette
+1|Pulls nearby enemies in|Skill hits her marked enemy
+2|Burst box fires twice as many colored shots|Her Burst absorbs an element
+4|One more Skill use|Always on
+6|Attacks turn Anemo with 20% more Anemo damage for 6s|Use Skill
+@Lyney
+1|Two hats at once and an extra stack|Fire his fully charged shot, every 15s
+2|20% CRIT damage every 2s, up to 60%|Keep Lyney on the field
+4|Enemies lose 20% Pyro resistance for 6s|Hit with a Pyro charged shot
+6|A second firework for 80% damage|Fire his fully charged shot
+@Freminet
+1|15% more CRIT Rate on his Skill finisher|Use Skill again to finish
+2|2 or 3 energy back|Use his Skill finisher
+4|9% ATK, up to twice|Trigger Freeze, Shatter or Superconduct
+6|12% CRIT damage, up to 3 times|Trigger Freeze, Shatter or Superconduct
+@Wriothesley
+1|Strong Charged Attack every 2.5s, with 200% more damage|Finish his combo during Skill, or below 60% HP
+2|Burst deals up to 200% more|Gain or lose HP during Skill, then use Burst
+4|Strong Charged Attack heals half his HP; extra healing speeds attacks|Use the strong Charged Attack, or overheal him
+6|Strong Charged Attack gets 10% CRIT Rate, 80% CRIT damage and an extra icicle|Use the strong Charged Attack
+@Neuvillette
+1|One free stack and harder to interrupt|Switch to him, then use his beam
+2|Up to 42% more beam CRIT damage|Trigger different Hydro reactions, 14% per stack
+4|One extra droplet|He gets healed on the field, every 4s
+6|Longer beam with extra hits|Fire the beam near droplets
+@Charlotte
+1|Extra healing for 6s|Her Burst heals someone
+2|10%, 20% or 30% ATK for 12s|Skill hits 1, 2 or 3 enemies
+4|2 energy back, up to 5 times|Burst hits an enemy marked by Skill
+6|An extra Cryo hit that also heals|Attack an enemy marked by hold Skill, every 6s
+@Furina
+1|Damage buff starts higher and has a higher cap|Use Burst
+2|Buff fills much faster; extra gives up to 140% max HP|Team HP goes up or down during Burst
+4|4 energy back|Her Skill hits or heals, every 5s
+6|Her attacks turn Hydro and strong; one form heals, the other hits harder|Use Skill, then attack with Furina within 10s
+@Chevreuse
+1|6 energy back|Active character triggers Overloaded in a Pyro and Electro team, every 10s
+2|Two extra explosions|Hold Skill and hit, every 10s
+4|Two free hold Skills|Use Burst, then hold Skill within 6s
+6|20% more Pyro and Electro damage, up to 3 times, plus a team heal|Get healed by her Skill
+@Navia
+1|Up to 9 energy back and faster Burst|Use Skill with shards
+2|Up to 36% Skill CRIT Rate and an extra cannon shot|Use Skill with 3 or more shards
+4|Enemies lose 20% Geo resistance for 8s|Hit them with Burst
+6|45% CRIT damage per shard above 3, and those shards come back|Use Skill with more than 3 shards
+@Gaming
+1|Heals him for 15%|His lion returns to him during Burst
+2|20% ATK for 5s|He is healed at full HP
+4|2 energy back|Skill plunge hits
+6|Skill plunge gets 20% CRIT Rate, 40% CRIT damage and more area|Use Skill, then plunge
+@Xianyun
+1|One more Skill use|Always on
+2|Doubles her plunge damage bonus; 20% ATK for herself|Team plunges during her Burst; ATK from Skill jumps
+4|Heals the team, more with more jumps|Skill jumps, then her landing hits, every 5s
+6|Up to 8 free Skills in 16s; up to 70% CRIT damage on landings|Use Burst; 3 jumps for the full bonus
+@Chiori
+1|A second doll|Have another Geo character and use Skill
+2|A small doll every 3s for 10s|Use Burst
+4|Up to 3 more small dolls|After Skill, press Skill again or attack, then keep attacking, every 15s
+6|Skill recharges 12s sooner; Normal Attacks hit much harder|After Skill, press Skill again or attack
+@Sigewinne
+1|Skill bubble bounces 3 more times and buffs more|Use Skill
+2|Enemies lose 35% Hydro resistance for 8s; she gets a shield while casting|Hit with Skill or Burst
+4|Burst lasts 3s longer|Use Burst
+6|Burst gets up to 20% CRIT Rate and 110% CRIT damage|Heal someone first, then use Burst
+@Arlecchino
+1|Much stronger attacks, and harder to interrupt|Attack with a Bond of Life
+2|A 900% ATK Pyro blast, and marks are ready at once|Skill, then Charged Attack to absorb marks, every 10s
+4|15 energy back and faster Burst|Absorb a mark, every 10s
+6|Stronger Burst; 10% CRIT Rate and 70% CRIT damage for 20s|CRIT needs Skill; use Burst with a high Bond of Life
+@Sethos
+1|15% more CRIT Rate|On his strongest charged shot
+2|15% more Electro damage, up to twice|Fire charged shots, use Burst, or get energy from reactions
+4|Team gets 80 Elemental Mastery for 10s|One shot hits 2 or more enemies
+6|Refunds the energy his shot used|Hit with his strongest charged shot, every 15s
+@Clorinde
+1|Two extra hits for 30% ATK each|Attack during Skill, every 1.2s
+2|A much bigger damage bonus, up to 3 stacks|Team triggers Electro reactions
+4|Burst deals up to 200% more|Use Burst with a high Bond of Life
+6|10% CRIT Rate, 70% CRIT damage, extra hits, 80% less damage taken|Use Skill
+@Emilie
+1|20% more Skill damage, and extra scents|Team triggers Burning or hits burning enemies with Dendro
+2|Enemies lose 30% Dendro resistance for 10s|Her Skill or Burst hits
+4|Burst lasts 2s longer and hits more often|Use Burst
+6|Her attacks turn Dendro and hit far harder|Use Skill or Burst, then attack with Emilie
+@Kachina
+1|3 energy back|Pick up a Crystallize shard, every 5s
+2|20 Nightsoul points and a free drill|Use Burst
+4|Active character gets 8-20% DEF|Stand in her Burst with enemies inside
+6|Geo damage for 200% of her DEF|Your shield breaks or is replaced, every 5s
+@Kinich
+1|100% more cannon CRIT damage|Fire his cannon during Skill
+2|Enemies lose 30% Dendro resistance; first cannon shot does double|Hit with Skill
+4|5 energy back; Burst deals 70% more|Swing-shoot or fire the cannon, every 2.8s
+6|Cannon bounces for a second 700% ATK hit|Cannon shot hits
+@Mualani
+1|First shark bite is far stronger|First bite after using Skill
+2|Starts with 2 bite stacks, and more from puffers|Use Skill, then pick up puffers
+4|8 energy per puffer; Burst deals 75% more|Pick up puffers
+6|Every bite gets the strong first-bite bonus|Bite during Skill
+@Xilonen
+1|Skill lasts longer; teammates are harder to interrupt|Use Skill
+2|Geo damage 50%, Pyro ATK 45%, Hydro HP 45%, Cryo CRIT damage 60%, Electro 25 energy|Her samples turn on; Geo is always on
+4|Next 6 Normal, Charged or Plunging hits add 65% of her DEF|Use Skill, then attack within 15s
+6|Her own attacks hit much harder, heal the team, and Skill time pauses for 5s|Attack during Skill, every 15s
+@Chasca
+1|More of her bullets turn elemental|Have Pyro, Hydro, Electro or Cryo teammates
+2|An extra 400% ATK elemental blast|Her elemental bullets hit, once per volley
+4|1.5 energy per hit and an extra 400% ATK blast|Use Burst with elemental teammates
+6|Next volley is instant with 120% CRIT damage|Her bullets turn elemental, every 3s
+@Ororon
+1|Skill bounces 2 more times; his passive hits 50% harder|Hit with Skill
+2|Up to 32% more Electro damage|Use Burst, best against groups
+4|8 energy back, and Burst hits faster|Use Burst
+6|Active character gets up to 30% ATK|His passive triggers; Burst triggers it too
+@Mavuika
+1|40% ATK for 8s, and charges Burst 25% faster|She gains Fighting Spirit
+2|Ring lowers defense by 20%; bike attacks hit much harder|Use Skill; tap for ring, hold for bike
+4|Damage buff stays at full strength and is 10% bigger|Use Burst
+6|Ring and bike attack together|While Skill is active
+@Citlali
+1|10 hits deal extra damage from her Elemental Mastery|Use Skill, then attack with a teammate
+2|250 Elemental Mastery for teammates, 125 for her; 20% less Pyro and Hydro resistance|Use Skill; resistance needs Freeze or Melt
+4|An extra strong skull and 8 energy|Her Skill storm hits, every 8s
+6|Up to 60% more Pyro and Hydro damage for the team|Use Skill with many Nightsoul points; it builds over time
+@Lan Yan
+1|Throws one more ring|Use Skill and touch Pyro, Hydro, Electro or Cryo
+2|Refills 40% of the shield|Normal Attack while shielded, every 2s
+4|Team gets 60 Elemental Mastery for 12s|Use Burst
+6|One more Skill use|Always on
+@Yumemizuki Mizuki
+1|One Swirl deals massive extra damage|During Skill, Swirl a marked enemy, every 3.5s
+2|Team deals more elemental damage, 4% per 100 of her Elemental Mastery|While Skill is active
+4|5 energy back, up to 4 times; snacks heal and hit|Pick up Burst snacks
+6|Team's Swirls can CRIT, 30% chance for double|While Skill is active
+@Iansan
+1|15 energy back|Fight during Skill, every 18s
+2|Active character gets 30% ATK|Use Burst, then switch out
+4|Keeps the Burst buff topped up|Teammate uses their Burst during hers
+6|Burst lasts 3s longer; active character deals 25% more|Keep moving during her Burst so her points overflow
+@Varesa
+1|Plunges hit much harder for 5s|Use Skill, then plunge
+2|Full power at once, and 11.5 energy|Plunge and hit
+4|A huge next plunge, or double Burst damage|Use Burst; the second needs her powered-up state
+6|10% CRIT Rate, 100% CRIT damage and 30 energy|Always on; energy comes with her powered-up state
+@Escoffier
+1|60% more Cryo CRIT damage for 15s|All 4 characters Hydro or Cryo, then use Skill or Burst
+2|5 teammate Cryo hits deal extra damage|Use Skill, then attack with a Cryo teammate
+4|Healing lasts 6s longer, with extra healing and 2 energy|Her healing CRITs, up to 7 times
+6|An extra 500% ATK Cryo hit, up to 6 times|Active character attacks while her Skill is out
+@Ifa
+1|6 energy back|Hit with Skill shots, every 8s
+2|A bigger team buff|Have Natlan teammates with many Nightsoul points
+4|100 Elemental Mastery for 15s, and a longer pull|Use Burst
+6|50% chance of an extra shot|Hold attack during Skill
+@Skirk
+1|A 500% ATK crystal blade per rift|Absorb Void Rifts with Charged Attack, hold Skill or the special Burst
+2|10 more Skill points, a stronger Burst, and 70% ATK|Use Skill; ATK needs the special Burst during it
+4|10%, 20% or 40% ATK|Cryo and Hydro teammates hit, for 1-3 stacks
+6|Strong extra attacks, one per rift absorbed|Absorb Void Rifts, then Normal Attack or use the big Burst
+@Dahlia
+1|2.5 energy back per stack|Team's Normal Attacks build his Burst stacks
+2|Shield is 25% stronger for 12s|His Burst makes a new shield
+4|Burst lasts 3s longer|Use Burst
+6|Attacks 10% faster, and revives a fallen character|During Burst; revive every 15 min
+@Ineffa
+1|Team deals up to 50% more Lunar-Charged damage for 20s|Use Skill to get her shield
+2|Extra 300% ATK Lunar-Charged hit, and a shield|Use Burst
+4|5 energy back|Team triggers Lunar-Charged, every 4s
+6|Extra 135% ATK Lunar-Charged hits|Thunderclouds strike while her C1 buff is on, every 3.5s
+@Lauma
+1|Heals the active character|Use Skill or Burst, then trigger Lunar-Bloom
+2|Bloom reactions hit much harder; Lunar-Bloom 40% more|Use Burst; the 40% needs 2 Moonsign characters
+4|4 energy back|Her Skill hits, every 5s
+6|Extra Lunar-Bloom hits; team Lunar-Bloom 25% stronger|Her Skill attacks; the 25% needs 2 Moonsign characters
+@Flins
+1|Special Skill every 4s, and 8 energy back|Energy needs Lunar-Charged, every 5.5s
+2|An extra Lunar-Charged hit; enemies lose 25% Electro resistance|Special Skill, then Normal Attack; the second needs 2 Moonsign characters
+4|20% ATK, and up to 220 Elemental Mastery from ATK|Always on
+6|His Lunar-Charged is 35% stronger, the team's 10%|Trigger Lunar-Charged; the 10% needs 2 Moonsign characters
+@Aino
+1|80 Elemental Mastery for Aino and the active character, 15s|Use Skill or Burst
+2|An extra water ball|Attack with a teammate during her Burst, every 5s
+4|10 energy back|Hit with Skill, every 10s
+6|Electro-Charged, Bloom and Lunar reactions 15% stronger, 35% with 2 Moonsign characters|Use Burst, lasts 15s
+@Nefer
+1|Lunar-Bloom hits are stronger|Use her special Charged Attack
+2|5 stacks instead of 3, 2 right away, and 200 Elemental Mastery at full|Use Skill, then absorb seeds with Charged Attacks
+4|Enemies lose 20% Dendro resistance|Stay near them during Skill
+6|Extra Lunar-Bloom hits, 15% stronger|Special Charged Attack; the 15% needs 2 Moonsign characters
+@Durin
+1|20 hits deal extra damage|Use Burst; light form buffs teammates, dark form buffs Durin
+2|Team deals 50% more Pyro and matching element damage|Trigger a Pyro reaction within 20s of his Burst
+4|Burst deals 40% more|Use Burst
+6|Burst ignores 30% of defense; light also lowers it for the team, dark ignores 40% more|Use Burst
+@Jahoda
+1|50% chance for Skill shots to bounce|Hit with Skill
+2|Two element bonuses at once|Use Burst with 2 Moonsign characters
+4|4 energy back|Her Burst robots take on an element
+6|Moonsign characters get 5% CRIT Rate and 40% CRIT damage for 20s|Fill her Skill flask with 2 Moonsign characters
+@Columbina
+1|A free Lunar strike, plus energy, stability or a shield|Use Skill, every 15s; the extra needs 2 Moonsign characters
+2|Lunar strikes come 34% faster; more HP for her, more stats for the active character|Her Lunar strike goes off; stats need 2 Moonsign characters
+4|4 energy back and a stronger Lunar strike|Her Lunar strike goes off, every 15s
+6|80% more CRIT damage for the reacting elements|Trigger a Lunar reaction in her Burst area
+@Zibai
+1|One more big attack, and the first one is far stronger|Use Skill
+2|Team deals 30% more Lunar-Crystallize damage; her big attack hits harder|During Skill; the second needs 2 Moonsign characters
+4|Fourth Normal hit deals 250%|Use her big attack, then Normal Attack
+6|Fills up 50% faster, and saved points add damage|Save past 70 points, then use the big attack
+@Illuga
+1|12 energy back|Illuga triggers a Geo reaction on the field, every 15s
+2|An extra Geo hit|Every 7 Burst stacks used by Geo hits
+4|Active character gets 200 DEF|During Burst
+6|Geo hits get 10% CRIT Rate and 30% CRIT damage; 80 Elemental Mastery|While his passive buff is on; the last needs 2 Moonsign characters
+@Varka
+1|One more big attack, and the first does double damage|Use Skill
+2|An extra 800% ATK strike|Use his special Skill or Charged Attack
+4|Team deals 20% more Anemo and Swirled element damage for 10s|Varka triggers Swirl
+6|A free second big attack, and up to 80% CRIT damage|After a big attack, tap Skill or hold attack
+@Lohen
+1|Fills his power 5 times as fast and holds 3 times as much|Teammates deal damage during his Skill
+2|An extra 500% ATK strike; teammates get 200 Elemental Mastery|Special Skill or Burst, then attack, every 4s
+4|Burst always at full strength, and 15 energy|Use Burst during Skill
+6|175% more CRIT damage, 2 more special Skills, no power used|Special Skill or Burst during Skill, every 7s
+@Linnea
+1|Lunar-Crystallize hits deal extra damage from her DEF|Use Skill, or set off Lunar-Crystallize's Moondrifts
+2|Hydro and Geo characters get 40% CRIT damage for 8s|Set off Moondrifts, by reacting or with Lumi's big hits
+4|25% DEF for Linnea and the active character, 5s|Set off Moondrifts
+6|C1 bonus is bigger and fills at once; Lunar-Crystallize 25% stronger|Use Skill; the 25% needs 2 Moonsign characters
+@Nicole
+1|An extra 600% ATK hit in your character's element|Attack with the active character, every 6s
+2|300 more ATK, 25% less enemy resistance and a shield|Use Skill; for resistance, stay 3s on the same character
+4|8 hits add 70% of her ATK|Use Skill, then stay 3s on the same character
+6|Attacks ignore 40% of defense|Use Skill, then stay 3s on one character; the whole team gets it
+@Prune
+1|2 energy back|Her hammer hits with an absorbed element, every 1.8s
+2|10% to 40% ATK for Prune|During Burst, as bell and hammer hit
+4|Hammer bounces for an extra 80% ATK|Hammer hits with an absorbed element
+6|Burst lasts 4s longer; 350 ATK for Prune and the active character|Her hammer hits with an absorbed element, then trigger any reaction
+@Sandrone
+1|Team deals 30% more Stellar damage; she attacks longer|While she is in Skill mode
+2|40% beam CRIT damage, plus 20% per beam, up to 100%|Fire beams with a Stellar reaction team
+4|An extra Stellar cannon shot|She deals Stellar damage, every 4s
+6|Third beam becomes a long one, and her Stellar damage is 20% stronger|Fire 3 beams in one Skill
+@Mitya
+1|Active character gets 40% CRIT damage; 10 energy back|While his Skill core is out
+2|Enemies lose 20% Cryo and Electro resistance; Elemental Mastery for the team|Enemies stand in his field with the core out
+4|Extra Stellar-Conduct hit|Every 5 beacons the core uses
+6|Team's Stellar-Conduct is 20% stronger|While his Skill core is out
+@Valeriy
+1|6 to 15 energy back|Use his special Charged Attack, every 15s
+2|Team gets 100 Elemental Mastery for 18s|Use Skill
+4|Holds 30 more charge and fills 30% faster|Always on
+6|His mortar and Burst hit twice as hard; enemies take 10% more Electro CRIT Rate|Hit with special Charged Attack or Burst
+@Vodyanitsa
+1|Team gets ATK from her HP for 5s|Her Skill heals
+2|50% more Hydro and Cryo CRIT damage; 60% Stellar Swirl instead with a vortex|Her Skill horn hits
+4|50% more healing below 40% HP, otherwise up to 60% HP for her|Her Skill heals someone
+6|Team deals 60% more Hydro and Cryo damage; Stellar Swirl 25% stronger|While her healing song is active
+@Vesna
+1|One more top-level slash, the first is free, 20% more Stellar Swirl damage|Use Skill
+2|40% ATK and full stacks|Use Skill
+4|Her passive gives 3 times the ATK and Elemental Mastery|Always on, once her passive is active
+6|An extra finisher; Stellar Swirl 20% stronger|After a top-level slash, tap attack or Skill within 5s
+@Danica
+1|20 energy back; Burst doubles her form buffs|Use her special Skill, every 14s; then Burst
+2|10 Stellar-Conduct hits per teammate deal extra damage|She places her Storm Anchor
+4|Teammates get 3 energy|Shielded character deals Stellar-Conduct, every 3.5s
+6|Team's Stellar-Conduct is 15% stronger, up to 40% more in guard form|While her Storm Anchor is out
+@Alyosha
+1|15 energy back|Team triggers an Electro reaction, every 18s
+2|Burst lasts 6s longer and marks more enemies|Use Burst
+4|Heals the most hurt teammate|His hound attacks
+6|His mark buff stacks twice; 100 Elemental Mastery at 2 stacks|Hit marked enemies twice
+@Anastasya
+1|Cryo characters get 15% ATK, others 60 Elemental Mastery|For 20s after her Skill
+2|Love: team gets 50% Stellar CRIT damage. Honor: her own attacks deal 30% more|Tap Skill for Love, hold Skill for Honor
+4|Her team buffs are 30% stronger|For 20s after her Skill
+6|Love: strong hit and 10% stronger team Stellar. Honor: huge finisher and 20% for her|Tap Skill, then switch (Love), or hold Skill, then tap it (Honor)
+@Odette
+1|An extra 300-450% ATK Stellar hit|Finish the dance from her special Skill
+2|7% ATK per stack; enemies lose 20% resistance to the Stellar elements|Stacks active; her dance double near enemies
+4|Teammates get half her Stellar bonus, and she adds hits|Use Burst, then teammates deal Stellar damage
+6|Team's Stellar damage is 25% stronger, hers 45%|While her stacks are active

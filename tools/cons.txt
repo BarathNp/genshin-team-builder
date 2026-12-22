@@ -1,0 +1,395 @@
+# Constellations that change a team or a build. name | C-number | kind | value | who it helps | short reason
+# kinds: self = the character's own damage or comfort; team = helps teammates (last-but-one column says whom);
+#        er = lowers the Energy Recharge goal by about this much; role = adds H healer, P shielder or B buffer;
+#        want = below this constellation the character is clearly weaker than their reputation
+# value: 2 small, 4 useful, 6 strong, 8 changes how the character plays. These are judgement calls, not calculated damage.
+# who: any, an element, melee:Element, Stellar, Lunar, a reaction name, phys, moon (Moonsign characters)
+Kamisato Ayaka|4|team|5|any|her Burst lowers enemy defense by 30%
+Kamisato Ayaka|6|self|5||a much stronger Charged Attack every 10 seconds
+Jean|4|team|6|Anemo|her Burst lowers enemy Anemo resistance by 40%
+Jean|2|team|2|any|faster attacks for the team
+Lisa|1|er|15||energy back from hold Skill
+Lisa|4|self|3||more lightning from her Burst
+Traveler (Anemo)|6|team|5|Pyro,Hydro,Electro,Cryo,Anemo|lowers Anemo and absorbed element resistance by 20%
+Traveler (Cryo)|2|team|3|Stellar|Elemental Mastery for the active character
+Traveler (Cryo)|6|team|6|Stellar|up to 40% more Stellar reaction damage for others
+Traveler (Cryo)|1|er|10||energy back from Stellar damage
+Traveler (Dendro)|1|er|15||energy back from the Skill
+Traveler (Dendro)|2|self|2||the Burst lasts longer
+Traveler (Dendro)|6|team|4|Dendro,Pyro,Hydro,Electro|12% more damage inside the Burst
+Traveler (Electro)|2|team|4|Electro|lowers enemy Electro resistance by 15%
+Traveler (Geo)|1|team|4|any|10% CRIT Rate inside the Burst
+Traveler (Geo)|4|er|20||energy back from the Burst
+Traveler (Hydro)|1|er|15||energy back from droplets
+Traveler (Pyro)|1|team|3|any|6% more damage for the active character, more for Natlan characters
+Barbara|2|team|4|Hydro|15% Hydro damage for the active character
+Kaeya|6|er|25||refunds 15 energy per Burst
+Kaeya|6|self|5||one more icicle in his Burst
+Kaeya|2|self|2||longer Burst against groups
+Diluc|1|self|3||more damage against healthy enemies
+Diluc|4|self|4||stronger Skill when used in rhythm
+Diluc|6|self|4||faster, stronger attacks after his Skill
+Razor|4|team|3|any|lowers enemy defense by 15%
+Razor|6|self|3||extra lightning on his attacks
+Amber|6|team|3|any|15% ATK for the team
+Venti|2|team|3|Anemo,phys|lowers enemy Anemo and Physical resistance
+Venti|6|team|5|Pyro,Hydro,Electro,Cryo,Anemo|lowers Anemo and absorbed element resistance by 20%
+Xiangling|1|team|4|Pyro|Guoba lowers enemy Pyro resistance by 15%
+Xiangling|4|self|8||her Burst lasts 40% longer, which covers a whole rotation
+Xiangling|6|team|4|Pyro|15% Pyro damage for the team
+Xiangling|4|want|3||her Burst runs out early without C4
+Beidou|2|self|5||her Burst lightning jumps to two more enemies
+Beidou|6|team|4|Electro|lowers enemy Electro resistance by 15%
+Xingqiu|1|self|2||one more rain sword
+Xingqiu|2|team|5|Hydro|lowers enemy Hydro resistance by 15%, and his Burst lasts longer
+Xingqiu|6|er|25||his Burst pays back most of its energy
+Xingqiu|6|self|6||far more rain swords
+Xiao|1|self|2||an extra Skill use
+Xiao|2|er|10||recharges faster off the field
+Xiao|6|self|7||free Skills while plunging into groups
+Ningguang|1|self|3||her attacks hit an area
+Ningguang|6|self|4||a stronger opener after her Burst
+Klee|2|team|5|any|her mines lower enemy defense by 23%
+Klee|6|team|3|Pyro|energy and Pyro damage for the team
+Zhongli|2|self|3||his Burst also gives the shield
+Fischl|6|self|7||Oz stays longer and attacks along with your active character
+Fischl|4|self|2||extra Burst damage
+Bennett|1|team|7|any|his ATK buff is bigger and works at any HP
+Bennett|6|team|4|melee:Pyro|15% Pyro damage for sword, claymore and polearm users
+Bennett|1|want|3||his buff stops above 70% HP without C1
+Tartaglia|6|self|5||resets his Skill cooldown after the Burst
+Noelle|6|self|8||a huge ATK bonus from her DEF; this is what makes her a real carry
+Noelle|1|self|3||her shield heals every time
+Qiqi|1|er|10||some energy back
+Chongyun|2|team|3|any|15% shorter cooldowns in his field
+Chongyun|4|er|15||energy back when he hits Cryo-affected enemies
+Chongyun|6|self|3||a fourth blade in his Burst
+Ganyu|1|team|4|Cryo|her arrows lower enemy Cryo resistance by 15%
+Ganyu|4|team|4|any|enemies in her Burst take up to 25% more damage
+Ganyu|6|self|4||one instant charged shot per Skill
+Albedo|1|er|5||refunds energy
+Albedo|6|team|3|any|17% more damage with a Crystallize shield
+Diona|1|er|20||refunds 15 energy per Burst
+Diona|2|self|3||a stronger shield
+Diona|6|team|6|reaction|200 Elemental Mastery for healthy characters in her Burst
+Mona|1|team|4|Hydro,Pyro,Electro|15% stronger Hydro reactions
+Mona|4|team|5|any|15% CRIT Rate against marked enemies
+Keqing|2|self|2||more particles
+Keqing|4|self|3||25% ATK after Electro reactions
+Keqing|6|self|3||up to 24% Electro damage
+Sucrose|1|self|4||a second Skill use for more grouping
+Sucrose|6|team|6|Pyro,Hydro,Electro,Cryo|20% elemental damage for the team
+Xinyan|2|role|P||a full-strength shield from her Burst
+Xinyan|4|team|3|phys|lowers enemy Physical resistance by 15%
+Rosaria|2|self|3||her Burst lasts 4 seconds longer
+Rosaria|4|er|10||refunds 5 energy per rotation
+Rosaria|6|team|4|phys|lowers enemy Physical resistance by 20%
+Hu Tao|1|self|7||free Charged Attacks, so she no longer runs out of stamina
+Hu Tao|4|team|3|any|12% CRIT Rate for others after a kill
+Hu Tao|6|self|3||survives a lethal hit
+Kaedehara Kazuha|1|self|3||a second Skill use around his Burst
+Kaedehara Kazuha|2|team|6|reaction|200 Elemental Mastery for whoever stands in his Burst
+Kaedehara Kazuha|6|self|4||strong Anemo attacks of his own
+Yanfei|4|role|P||a shield from her Burst
+Yanfei|6|self|3||one more seal for her Charged Attack
+Yoimiya|2|self|4||25% Pyro damage after a CRIT
+Yoimiya|6|self|6||extra arrows from half her attacks
+Thoma|2|self|2||his Burst lasts 3 seconds longer
+Thoma|4|er|25||refunds 15 energy per Burst
+Thoma|6|team|4|any|15% stronger Normal, Charged and Plunging Attacks
+Eula|1|self|4||30% more Physical damage
+Eula|6|self|6||her sword starts charged and fills faster
+Raiden Shogun|1|self|2||charges her Burst faster
+Raiden Shogun|2|self|8||her Burst ignores 60% of enemy defense
+Raiden Shogun|4|team|4|any|30% ATK for others after her Burst
+Sayu|1|self|3||heals and attacks at once
+Sayu|6|self|5||her Elemental Mastery boosts damage and healing
+Sangonomiya Kokomi|6|self|3||40% Hydro damage while healing
+Gorou|4|self|3||his field heals with three Geo characters
+Gorou|6|team|7|Geo|up to 40% Geo CRIT damage
+Gorou|6|want|3||C6 is his strongest buff
+Kujou Sara|2|self|3||easier to buff yourself and keep the buff up
+Kujou Sara|6|team|8|Electro|60% Electro CRIT damage
+Kujou Sara|6|want|4||C6 is most of her value
+Arataki Itto|1|self|3||a faster start
+Arataki Itto|2|self|3||energy and cooldown from Geo teammates
+Arataki Itto|6|self|6||70% CRIT damage on Charged Attacks
+Yae Miko|1|er|10||refunds energy after her Burst
+Yae Miko|2|self|6||higher level totems with more range
+Yae Miko|4|team|4|Electro|20% Electro damage for the team
+Yae Miko|6|self|6||her totems ignore 60% of enemy defense
+Shikanoin Heizou|1|self|2||faster attacks and one free stack
+Shikanoin Heizou|4|er|10||refunds energy
+Shikanoin Heizou|6|self|4||far better CRIT on his Skill
+Yelan|1|er|20||a second Skill use, so more particles
+Yelan|2|self|5||an extra arrow with every Burst attack
+Yelan|4|team|2|any|up to 40% more max HP
+Yelan|6|self|7||five empowered shots per Burst
+Kirara|6|team|3|any|12% elemental damage for the team
+Kirara|6|role|B||12% elemental damage for the team
+Kirara|4|self|2||extra attacks alongside your active character
+Shenhe|1|er|10||a second quick Skill
+Shenhe|2|team|4|Cryo|15% Cryo CRIT damage and a longer Burst
+Shenhe|6|team|3|Cryo|her buff lasts through fast attacks
+Yun Jin|2|team|4|any|15% stronger Normal Attacks
+Yun Jin|6|team|3|any|12% faster Normal Attacks
+Kuki Shinobu|2|self|4||her ring lasts 3 seconds longer
+Kuki Shinobu|4|self|2||extra Electro hits
+Kamisato Ayato|1|self|3||more damage below half HP
+Kamisato Ayato|2|self|4||50% more max HP while attacking
+Kamisato Ayato|6|self|5||two extra slashes per Skill
+Collei|1|er|20||recharges faster off the field
+Collei|4|team|4|reaction|60 Elemental Mastery for others
+Collei|4|role|B||60 Elemental Mastery for others
+Collei|2|self|2||longer Dendro coverage
+Dori|4|team|2|any|energy or healing for the linked character
+Dori|6|self|2||Normal Attacks heal the team
+Tighnari|1|self|3||15% CRIT Rate on Charged Attacks
+Tighnari|2|self|3||20% Dendro damage
+Tighnari|4|team|3|reaction|up to 120 Elemental Mastery for the team
+Tighnari|6|self|6||faster shots and an extra arrow
+Nilou|2|team|7|Hydro,Dendro|lowers Hydro and Dendro resistance by 35%
+Nilou|6|self|4||a lot of CRIT from her HP
+Cyno|2|self|4||up to 50% Electro damage
+Cyno|6|self|6||many extra bolts
+Candace|1|self|2||her Burst lasts longer
+Candace|6|team|3|any|extra Hydro waves with the active character's attacks
+Nahida|1|team|3|Dendro,Electro,Hydro,Pyro|counts one more element for her Burst
+Nahida|2|team|8|Dendro,Bloom,Hyperbloom,Burning,Quicken|Dendro reactions can CRIT and enemy defense drops by 30%
+Nahida|6|self|5||strong on-field damage
+Layla|1|self|3||a stronger shield
+Layla|4|team|3|any|stronger Normal and Charged Attacks
+Layla|4|role|B||stronger Normal and Charged Attacks
+Layla|6|self|3||40% more damage from stars
+Wanderer|1|self|3||faster attacks
+Wanderer|2|self|4||a much stronger Burst
+Wanderer|4|self|3||an extra elemental buff
+Wanderer|6|self|6||an extra hit with every attack
+Faruzan|2|self|4||her Burst lasts 6 seconds longer
+Faruzan|4|er|15||energy back from her vortex
+Faruzan|6|er|30||her vortex triggers by itself, which feeds her energy
+Faruzan|6|team|9|Anemo|40% Anemo CRIT damage
+Faruzan|6|want|5||C6 is most of her value
+Yaoyao|1|team|3|Dendro|15% Dendro damage near her radishes
+Yaoyao|2|er|10||energy back during her Burst
+Yaoyao|6|self|3||bigger radishes that heal more
+Alhaitham|2|self|3||up to 200 Elemental Mastery
+Alhaitham|4|team|2|reaction|Elemental Mastery for others
+Alhaitham|6|self|6||large CRIT bonus
+Dehya|1|self|4||damage from her max HP
+Dehya|2|self|3||her field lasts longer
+Dehya|6|self|4||a stronger, longer Burst
+Mika|4|er|20||refunds up to 15 energy
+Mika|6|team|6|phys|60% Physical CRIT damage
+Kaveh|2|self|2||faster attacks
+Kaveh|4|team|3|Bloom|stronger Bloom cores
+Kaveh|6|self|3||bursts all cores around him
+Baizhu|2|self|2||more healing and hits
+Baizhu|4|team|3|reaction|80 Elemental Mastery for the team
+Baizhu|6|self|4||shields refresh constantly
+Lynette|1|self|2||pulls enemies in
+Lynette|4|er|15||a second Skill use
+Lyney|1|self|4||two hats at once
+Lyney|2|self|5||up to 60% CRIT damage
+Lyney|4|self|4||lowers enemy Pyro resistance by 20%
+Lyney|6|self|5||a second firework
+Freminet|2|er|10||energy back from his Skill
+Freminet|6|self|4||up to 36% CRIT damage
+Wriothesley|1|self|6||his strong punch comes up far more often
+Wriothesley|2|self|5||up to 200% stronger Burst
+Wriothesley|6|self|6||extra icicle and CRIT on his strong punch
+Neuvillette|1|self|7||hard to interrupt and needs one fewer reaction, so almost any team works
+Neuvillette|2|self|5||42% CRIT damage
+Neuvillette|4|self|2||more droplets when healed
+Neuvillette|6|self|7||a longer beam with extra hits
+Charlotte|1|self|3||extra healing over time
+Charlotte|4|er|20||up to 10 energy back
+Charlotte|6|self|2||extra attacks and healing
+Furina|1|team|5|any|her damage buff starts higher and goes higher
+Furina|2|team|7|any|her buff fills almost at once, so a weaker healer is fine
+Furina|4|er|30||refunds 4 energy again and again
+Furina|6|self|7||strong attacks of her own and team healing
+Furina|6|role|H||heals the team herself for a while
+Chevreuse|1|team|2|Overloaded|energy back from Overloaded
+Chevreuse|2|self|2||extra explosions
+Chevreuse|4|team|2|Pyro,Electro|her Skill can be used twice more after the Burst
+Chevreuse|6|team|7|Pyro,Electro|up to 60% Pyro and Electro damage
+Navia|1|er|15||energy and cooldown from her Skill
+Navia|2|self|5||36% CRIT Rate on her Skill
+Navia|4|self|4||lowers enemy Geo resistance by 20%
+Navia|6|self|6||up to 135% CRIT damage and keeps ammo
+Gaming|2|self|2||20% ATK when overhealed
+Gaming|4|er|10||energy back from plunges
+Gaming|6|self|5||20% CRIT Rate and 40% CRIT damage
+Xianyun|1|self|2||a second Skill use
+Xianyun|2|team|5|plunge|doubles her plunge bonus
+Xianyun|6|self|3||free Skills during her Burst
+Chiori|1|self|5||a second doll with just one Geo teammate
+Chiori|2|self|3||extra dolls during her Burst
+Chiori|4|self|3||extra dolls with your active character
+Sigewinne|2|team|3|Hydro|lowers enemy Hydro resistance and gives a shield
+Sigewinne|6|self|4||large CRIT bonus on her Burst
+Arlecchino|1|self|6||a much bigger bonus from Bond of Life, and harder to interrupt
+Arlecchino|2|self|6||a big extra Pyro blast each rotation
+Arlecchino|4|self|3||energy and faster Skill
+Arlecchino|6|self|6||large CRIT and Burst bonus
+Sethos|1|self|3||15% CRIT Rate
+Sethos|2|self|3||up to 30% Electro damage
+Sethos|4|team|3|reaction|80 Elemental Mastery for the team
+Sethos|6|self|3||refunds the energy his shots use
+Clorinde|1|self|5||extra coordinated hits
+Clorinde|2|self|5||a much larger bonus from Electro reactions
+Clorinde|6|self|6||large CRIT bonus
+Emilie|1|self|4||20% more Skill damage
+Emilie|2|team|5|Dendro|lowers enemy Dendro resistance by 30%
+Emilie|6|self|4||strong attacks of her own
+Kachina|1|er|10||energy from shards
+Kachina|4|team|3|Geo|up to 20% DEF for the active character
+Kinich|1|self|5||100% CRIT damage on his cannon
+Kinich|2|self|6||lowers Dendro resistance by 30%, and a double-strength first shot
+Kinich|4|self|3||more energy and a stronger Burst
+Kinich|6|self|6||his cannon bounces to hit twice
+Mualani|1|self|5||a far stronger first bite
+Mualani|2|self|3||more time in Nightsoul
+Mualani|6|self|7||every bite gets the C1 bonus
+Xilonen|2|team|8|Geo,Pyro,Hydro,Cryo,Electro|a big bonus that depends on each teammate's element
+Xilonen|4|team|3|any|extra damage on six attacks
+Chasca|1|self|3||more elemental bullets
+Chasca|2|self|4||an extra elemental blast
+Chasca|6|self|6||instant shots and 120% CRIT damage
+Ororon|1|self|4||50% more off-field damage
+Ororon|4|er|10||refunds energy
+Ororon|6|team|3|any|up to 30% ATK for the active character
+Mavuika|1|self|4||40% ATK and faster Fighting Spirit
+Mavuika|2|self|7||much stronger attacks, or 20% lower enemy defense
+Mavuika|4|team|2|any|her damage buff no longer fades
+Mavuika|6|self|7||bike and ring attack together
+Citlali|1|team|6|any|extra damage on teammates' hits
+Citlali|2|team|6|reaction|250 Elemental Mastery for the shielded character
+Citlali|6|team|7|Pyro,Hydro|up to 60% Pyro and Hydro damage
+Lan Yan|4|team|3|reaction|60 Elemental Mastery for the team
+Lan Yan|2|self|2||a shield that repairs itself
+Yumemizuki Mizuki|1|self|6||a very large bonus on Swirls
+Yumemizuki Mizuki|2|team|4|Pyro,Hydro,Electro,Cryo|elemental damage from her Elemental Mastery
+Yumemizuki Mizuki|4|er|15||up to 20 energy back
+Yumemizuki Mizuki|6|team|4|Swirl,Stellar Swirl|Swirls can CRIT
+Iansan|1|er|30||energy back as she spends Nightsoul
+Iansan|2|team|4|any|30% ATK for the active character
+Iansan|6|team|5|any|25% more damage for the active character
+Varesa|1|self|4||a stronger plunge every time
+Varesa|2|self|6||full power without charging up first
+Varesa|6|self|6||10% CRIT Rate and 100% CRIT damage
+Escoffier|1|team|7|Cryo|60% Cryo CRIT damage when everyone is Hydro or Cryo
+Escoffier|2|team|4|Cryo|extra damage on teammates' Cryo hits
+Escoffier|4|er|10||refunds energy
+Escoffier|6|self|6||a strong extra hit every half second
+Ifa|1|er|20||refunds energy
+Ifa|4|self|3||better grouping and 100 Elemental Mastery
+Skirk|1|self|5||extra crystal blades from Void Rifts
+Skirk|2|self|6||longer attack mode and 70% ATK
+Skirk|4|self|3||up to 40% ATK
+Skirk|6|self|7||coordinated attacks from her stacks
+Dahlia|1|er|20||energy back as he builds stacks
+Dahlia|2|self|2||a stronger shield
+Dahlia|6|team|3|any|10% faster attacks, and saves a fallen character
+Ineffa|1|team|5|Lunar-Charged|up to 50% Lunar-Charged damage
+Ineffa|1|role|B||boosts Lunar-Charged damage
+Ineffa|2|self|3||extra Lunar-Charged damage from her Burst
+Ineffa|4|er|10||energy back from Lunar-Charged
+Ineffa|6|self|6||extra hits with every thundercloud strike
+Lauma|1|role|H||heals when Lunar-Bloom triggers
+Lauma|1|self|3||heals and saves stamina
+Lauma|2|team|7|Lunar-Bloom,Bloom,Hyperbloom|a much bigger bonus for Bloom damage
+Lauma|4|er|20||refunds energy
+Lauma|6|self|6||extra Lunar-Bloom hits
+Flins|1|self|3||a shorter Skill cooldown and energy back
+Flins|2|self|6||extra Lunar-Charged hits, and lower Electro resistance
+Flins|4|self|3||20% ATK and more Elemental Mastery
+Flins|6|self|5||35% stronger Lunar-Charged
+Aino|1|team|4|reaction|80 Elemental Mastery for the active character
+Aino|2|self|3||extra water balls
+Aino|4|er|20||refunds 10 energy
+Aino|6|team|5|Lunar-Charged,Lunar-Bloom,Lunar-Crystallize,Electro-Charged,Bloom|up to 35% stronger reactions
+Nefer|1|self|4||stronger Lunar-Bloom hits
+Nefer|2|self|6||more stacks and a faster start
+Nefer|4|self|4||lowers enemy Dendro resistance by 20%
+Nefer|6|self|6||extra Lunar-Bloom hits
+Durin|1|team|6|any|extra damage on teammates' hits
+Durin|2|team|7|Pyro,Hydro,Cryo,Electro,Dendro|50% more Pyro and reaction element damage
+Durin|4|self|4||40% more Burst damage
+Durin|6|team|6|any|his dragons lower enemy defense
+Jahoda|1|self|2||more elemental hits
+Jahoda|2|team|3|moon|two of her element buffs at once
+Jahoda|4|er|20||refunds energy
+Jahoda|6|team|5|moon|40% CRIT damage for Moonsign characters
+Columbina|1|team|4|Lunar|extra Lunar trigger, plus energy or a shield
+Columbina|2|team|6|Lunar|more Lunar hits, and more stats for the active character
+Columbina|4|er|10||refunds energy
+Columbina|6|team|8|Lunar|80% CRIT damage for the reacting elements
+Zibai|1|self|5||a stronger start and one more big attack
+Zibai|2|team|4|Lunar-Crystallize|30% more Lunar-Crystallize damage
+Zibai|2|self|5||a much stronger big attack
+Zibai|6|self|6||bigger attacks, more often
+Illuga|1|er|20||refunds 12 energy
+Illuga|2|self|3||extra hits
+Illuga|4|team|3|Geo|200 DEF for the active character
+Illuga|6|team|6|Geo|10% CRIT Rate and 30% CRIT damage for Geo
+Varka|1|self|6||a stronger start and one more big attack
+Varka|2|self|6||an extra strike with every big attack
+Varka|4|team|4|Anemo,Pyro,Hydro,Electro,Cryo|20% elemental damage for the team
+Varka|6|self|7||far more big attacks
+Lohen|1|self|5||fills his power much faster
+Lohen|2|self|5||an extra strong follow-up
+Lohen|4|self|3||a full-strength Burst every time
+Lohen|6|self|7||175% CRIT damage and a longer attack mode
+Linnea|1|team|6|Lunar-Crystallize|extra damage on Lunar-Crystallize
+Linnea|2|team|6|Hydro,Geo|40% CRIT damage for Hydro and Geo
+Linnea|4|team|2|Geo|25% DEF
+Linnea|6|team|6|Lunar-Crystallize|25% stronger Lunar-Crystallize
+Nicole|1|team|6|any|extra elemental hits with your active character
+Nicole|2|team|7|any|lowers enemy resistance by 25% and adds ATK
+Nicole|4|team|4|any|extra damage on every attack
+Nicole|6|team|7|any|attacks ignore 40% of enemy defense
+Prune|1|er|10||refunds energy
+Prune|2|self|3||up to 40% more ATK for herself
+Prune|4|self|2||an extra elemental hit
+Prune|6|team|5|any|350 ATK after reactions, and a longer Burst
+Sandrone|1|team|6|Stellar|30% more Stellar reaction damage for everyone
+Sandrone|1|self|4||stays in her attack mode longer
+Sandrone|2|self|6||large CRIT damage on her beams
+Sandrone|4|self|4||an extra cannon
+Sandrone|6|self|7||a continuous beam
+Mitya|1|team|6|any|40% CRIT damage for the active character
+Mitya|2|team|8|Cryo,Electro|lowers Cryo and Electro resistance by 20%, plus Elemental Mastery
+Mitya|4|self|3||extra Stellar-Conduct hits
+Mitya|6|team|5|Stellar-Conduct|20% stronger Stellar-Conduct
+Valeriy|1|er|15||refunds energy
+Valeriy|2|team|4|reaction|100 Elemental Mastery for the team
+Valeriy|2|role|B||100 Elemental Mastery for the team
+Valeriy|6|team|4|Electro|10% CRIT Rate for Electro damage
+Vodyanitsa|1|team|3|any|ATK for the team when she heals
+Vodyanitsa|2|team|6|Hydro,Cryo|50% CRIT damage for Hydro and Cryo
+Vodyanitsa|6|team|7|Hydro,Cryo|60% Hydro and Cryo damage
+Vesna|1|self|4||20% more Stellar Swirl damage
+Vesna|2|self|5||40% ATK at full stacks
+Vesna|4|self|4||triple stat bonuses from her passive
+Vesna|6|self|6||an extra finisher
+Danica|1|er|15||refunds 20 energy
+Danica|1|team|5|Stellar-Conduct|her form buffs are twice as strong
+Danica|2|team|5|Stellar-Conduct|extra damage on teammates' Stellar-Conduct hits
+Danica|4|team|2|Stellar-Conduct|energy for the team
+Danica|6|team|6|Stellar-Conduct|15% or more extra Stellar-Conduct damage
+Alyosha|1|er|30||refunds 15 energy from Electro reactions
+Alyosha|2|self|5||his Burst lasts 6 seconds longer
+Alyosha|4|self|3||his hound heals the weakest character
+Alyosha|6|team|3|reaction|100 Elemental Mastery for the active character
+Anastasya|1|team|5|Stellar|more ATK and Elemental Mastery for the team
+Anastasya|2|team|7|Stellar|50% Stellar CRIT damage for everyone
+Anastasya|2|self|5||30% more damage from her own attacks
+Anastasya|4|team|4|Stellar|30% stronger team buffs
+Anastasya|6|team|5|Stellar|10% stronger Stellar reactions
+Anastasya|6|self|6||keeps everyone's Accolades for herself
+Odette|1|self|5||a big extra hit after her dance
+Odette|2|team|5|Stellar|ATK, and lower enemy resistance
+Odette|4|team|5|Stellar|more Stellar damage for others
+Odette|6|team|6|Stellar|stronger Stellar reactions for everyone

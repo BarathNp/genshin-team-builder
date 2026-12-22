@@ -1,0 +1,125 @@
+# Supports that can be built more than one way. name|role|4-piece set|sands/goblet/circlet|best weapon|free weapon   ("-" keeps the character's usual one)
+# off = damage while off the field, buff = raise the team's damage, res:Elements = lower enemy resistance to those elements (swirl = whatever they Swirl)
+Jean|res:swirl|15002|-|-|-
+Jean|buff|15007|-|-|-
+Lisa|off|15020|E,M/X/C|-|-
+Lisa|buff|15007|-|Thrilling Tales of Dragon Slayers|Thrilling Tales of Dragon Slayers
+Traveler (Anemo)|res:swirl|15002|-|-|-
+Traveler (Anemo)|buff|15007|-|-|-
+Traveler (Cryo)|off|15046|-|-|-
+Traveler (Cryo)|buff|15048|-|-|-
+Traveler (Dendro)|res:Dendro|15025|-|-|-
+Traveler (Dendro)|buff|15007|-|-|-
+Traveler (Electro)|off|15020|-|-|-
+Traveler (Electro)|buff|15007|-|-|-
+Traveler (Pyro)|off|15032|A,E/X/C|-|-
+Traveler (Pyro)|buff|15037|-|-|-
+Kaeya|off|15020|-|-|-
+Kaeya|buff|15007|-|-|-
+Amber|off|15020|-|-|-
+Amber|buff|15007|-|-|-
+Xiangling|off|15020|-|-|-
+Xiangling|buff|15007|-|-|-
+Beidou|off|15020|-|-|-
+Beidou|buff|15007|-|-|-
+Xingqiu|off|15020|-|-|-
+Xingqiu|buff|15007|-|-|-
+Zhongli|res:Pyro,Hydro,Anemo,Electro,Dendro,Cryo,Geo|15017|H/H/H|-|-
+Zhongli|buff|15014|H/H/H|-|-
+Zhongli|off|15007|H/X/C|-|-
+Albedo|off|15021|-|-|-
+Albedo|buff|15007|-|-|-
+Mona|off|15020|-|-|-
+Mona|buff|15007|-|Thrilling Tales of Dragon Slayers|Thrilling Tales of Dragon Slayers
+Sucrose|res:swirl|15002|-|-|-
+Sucrose|buff|10007|-|Thrilling Tales of Dragon Slayers|Thrilling Tales of Dragon Slayers
+Rosaria|off|15020|-|-|-
+Rosaria|buff|15007|-|-|-
+Chongyun|off|15020|A/X/C|-|-
+Chongyun|buff|15007|-|-|-
+Kaedehara Kazuha|res:swirl|15002|-|-|-
+Kaedehara Kazuha|buff|15007|-|-|-
+Raiden Shogun|off|15020|-|-|-
+Raiden Shogun|buff|15007|-|-|-
+Sangonomiya Kokomi|off|15022|-|-|-
+Sangonomiya Kokomi|buff|15017|-|Thrilling Tales of Dragon Slayers|Thrilling Tales of Dragon Slayers
+Sangonomiya Kokomi|res:Dendro|15025|-|-|-
+Yelan|off|15020|-|-|-
+Yelan|buff|15007|-|-|-
+Kirara|buff|15017|-|-|-
+Kirara|res:Dendro|15025|-|-|-
+Aloy|off|15020|-|-|-
+Aloy|buff|15007|-|-|-
+Collei|off|15020|-|-|-
+Collei|res:Dendro|15025|-|-|-
+Nahida|off|15026|M/X/C|-|-
+Nahida|res:Dendro|15025|-|-|-
+Layla|buff|15017|H/H/H|-|-
+Layla|off|15032|H/X/C|-|-
+Yaoyao|buff|15017|-|-|-
+Yaoyao|res:Dendro|15025|-|-|-
+Baizhu|buff|15007|-|-|-
+Baizhu|res:Dendro|15025|-|-|-
+Lynette|res:swirl|15002|-|-|-
+Lynette|off|15020|-|-|-
+Lynette|buff|15007|-|-|-
+Charlotte|buff|15007|-|-|-
+Charlotte|off|15032|A,E/X/C|-|-
+Xianyun|buff|15007|-|-|-
+Xianyun|res:swirl|15002|-|-|-
+Emilie|off|15036|-|-|-
+Emilie|res:Dendro|15025|-|-|-
+Kachina|buff|15037|-|-|-
+Kachina|off|15032|-|-|-
+Ororon|off|15032|-|-|-
+Ororon|buff|15037|-|-|-
+Lan Yan|res:swirl|15002|-|-|-
+Lan Yan|buff|15007|-|-|-
+Escoffier|off|15032|-|-|-
+Escoffier|buff|15007|-|-|-
+Ifa|res:swirl|15002|-|-|-
+Ifa|buff|15037|-|-|-
+Ineffa|off|15043|-|-|-
+Ineffa|buff|15042|-|-|-
+Lauma|buff|15042|-|-|-
+Lauma|res:Dendro|15025|-|-|-
+Aino|off|15032|M,E/X/C|-|-
+Aino|buff|15042|-|-|-
+Durin|off|15044|-|-|-
+Durin|buff|15045|-|-|-
+Jahoda|res:swirl|15002|-|-|-
+Jahoda|buff|15042|-|-|-
+Columbina|off|15043|-|-|-
+Columbina|buff|15042|-|-|-
+Linnea|off|15021|D/D/C|-|-
+Linnea|buff|15042|-|-|-
+Prune|res:swirl|15002|-|-|-
+Prune|buff|15045|-|-|-
+Mitya|off|15046|-|-|-
+Mitya|buff|10007|-|-|-
+Valeriy|off|15046|-|-|-
+Valeriy|buff|15017|A/A/C|-|-
+Alyosha|off|15046|-|-|-
+Alyosha|buff|15007|-|-|-
+Anastasya|off|15049|-|-|-
+Anastasya|buff|15048|-|-|-
+Odette|off|15046|-|-|-
+Odette|buff|15048|-|-|-
+Danica|off|15046|-|-|-
+Danica|buff|15048|A/A/C|-|-
+Venti|res:swirl|15002|-|-|-
+Venti|buff|15007|-|-|-
+Sayu|res:swirl|15002|-|-|-
+Sayu|buff|15007|-|-|-
+Kuki Shinobu|off|15028|-|-|-
+Kuki Shinobu|res:Dendro|15025|-|-|-
+Thoma|off|15020|-|-|-
+Thoma|buff|15007|-|-|-
+Gorou|off|15020|-|-|-
+Gorou|buff|15007|-|-|-
+Faruzan|off|15020|-|-|-
+Faruzan|buff|15007|-|-|-
+Yun Jin|off|15021|-|-|-
+Yun Jin|buff|15007|-|-|-
+Dehya|buff|15017|-|-|-
+Dehya|res:Dendro|15025|-|-|-

@@ -1,0 +1,137 @@
+# name | order | as support | as main damage | opener | note
+# order: lower goes earlier. Long-lasting things first, short buffs last, main damage always at the end.
+# E Skill, hE hold Skill, Q Burst, A4 attack x4, A~8 attack for about 8s, C charged attack (C3, C~6), P plunge
+# =plain words ~~ short code   ({N} in a code becomes the full attack string, such as N5)
+# note: "support note // main note" when they differ
+# opener: pressed at the very start when this character is the main damage dealer
+Kamisato Ayaka|45|E,Q|E,Q,A~4,C1||Her own sprint makes her attacks Cryo. That is part of her kit and optional here.
+Jean|60|Q,E|||
+Lisa|45|hE,Q|||
+Traveler (Anemo)|50|Q,E|||
+Traveler (Cryo)|40|E,Q|E,A~8,C1,Q||
+Traveler (Dendro)|20|E,Q|||
+Traveler (Electro)|40|Q,E|||
+Traveler (Geo)|15|E,Q|||
+Traveler (Hydro)|30|hE,Q|||
+Traveler (Pyro)|30|E,Q|||
+Barbara|30|E|E,A~8||
+Kaeya|50|E,Q|||
+Diluc|90||Q,=(Attack ×2, then Skill) ×3 ~~ (N2 E)×3,A~4||
+Razor|90||E,Q,A~12||
+Amber|45|E,Q|||
+Venti|50|E,Q|||
+Xiangling|64|Q,E|||
+Beidou|42|Q,E|||
+Xingqiu|35|Q,E|||
+Xiao|90||E,E,Q,=Jump and plunge for about 12s ~~ P(12s)||
+Ningguang|90||E,Q,=(Attack ×2, then charged attack) for about 8s ~~ N2C(8s)||
+Klee|90||E,Q,=(Attack ×2, then charged attack) for about 8s ~~ N2C(8s)||
+Zhongli|5|hE|||
+Fischl|25|=Skill (or Burst if Skill is not ready) ~~ E or Q|||
+Bennett|62|Q,E|||
+Tartaglia|90||E,=(Attack ×3, then charged attack) for about 8s ~~ N3C(8s),Q,=Skill again to put the blades away ~~ E||
+Noelle|90|E|E,Q,A~12||
+Qiqi|25|E,Q|||
+Chongyun|58|Q,E|||
+Ganyu|90|E,Q|E,Q,=Fully charged shots ×4 ~~ C×4||
+Albedo|8|E,Q|||
+Diona|30|hE,Q|||
+Mona|70|E,Q|||
+Keqing|90||E,E,Q,=(Attack ×2, then charged attack) for about 6s ~~ N2C(6s)||
+Sucrose|56|E,Q|E,Q,A~8||
+Xinyan|30|E,Q|||
+Rosaria|50|E,Q|||
+Hu Tao|90||E,=(Attack ×2, then charged attack) for about 8s ~~ N2C(8s),Q||
+Kaedehara Kazuha|56|=Skill, then plunge ~~ E P,Q|||
+Yanfei|90||E,Q,=(Attack ×3, then charged attack) for about 10s ~~ N3C(10s)||
+Yoimiya|90||E,A~10,Q||
+Thoma|40|Q,E|||
+Eula|90||E,Q,A4,hE,A4||
+Raiden Shogun|6|E|Q,A~7|E|
+Sayu|52|E,Q|||
+Sangonomiya Kokomi|20|E|E,Q,A~9||
+Gorou|58|E,Q|||
+Kujou Sara|68|E,=One charged shot ~~ C,Q|||
+Arataki Itto|90||E,Q,=Attack for about 10s. Hold attack when his stacks are full ~~ {N}(10s)+C||
+Yae Miko|10|E,E,E|||If her Burst is ready, use it now, then Skill ×3 again. Her Burst uses up the totems.
+Shikanoin Heizou|90||Q,A4,hE,A4||
+Yelan|34|Q,E|||
+Kirara|28|E,Q|||
+Aloy|45|E,Q|||
+Shenhe|66|Q,hE|||
+Yun Jin|60|Q,E|||
+Kuki Shinobu|38|E|E,A~8||
+Kamisato Ayato|90|Q|Q,E,A~6||
+Collei|35|E,Q|||
+Dori|40|E,Q|||
+Tighnari|90||E,=Fully charged shots ×3 ~~ C×3,Q||
+Nilou|22|E,E,E,E|||The first Skill starts her dance, the next three are the steps.
+Cyno|90||Q,=Attack for about 12s. Press Skill whenever it is ready ~~ {N}(12s)+E||
+Candace|58|E,Q|||
+Nahida|14|hE,Q|hE,Q,A~8||
+Layla|26|E,Q|||
+Wanderer|90||E,A~8,Q||
+Faruzan|54|Q,E,=One charged shot ~~ C|||
+Yaoyao|32|E,Q|||
+Alhaitham|90||Q,E,A~10||
+Dehya|18|E|||
+Mika|52|E,Q|||
+Kaveh|90||E,Q,=Attack for about 11s. Press Skill whenever it is ready ~~ {N}(11s)+E||
+Baizhu|36|E,Q|||
+Lynette|48|E,Q|||
+Lyney|90||=Fully charged shots ×2 ~~ C×2,Q,E||
+Freminet|90||Q,=(Skill, attack ×2, Skill) ×3 ~~ (E N2 E)×3||
+Wriothesley|90||E,=Attack ×5, then charged attack, for about 9s ~~ N5C(9s),Q||Use the charged attack when his HP is below 60%. It hits harder and heals him, once every 5 seconds. Above 60%, just keep attacking.
+Neuvillette|90||E,C1,Q,C2||
+Charlotte|32|E,Q|||
+Furina|10|E,Q|||
+Chevreuse|60|hE,Q|||
+Navia|90||Q,hE,A3,hE,A3||
+Gaming|90||Q,=(Skill, then plunge) ×4 ~~ (E P)×4||
+Xianyun|48|Q,=Skill, then plunge ~~ E P|||
+Chiori|8|E,Q|||
+Sigewinne|24|hE|||
+Arlecchino|90||C1,A~10,Q|E|Her opening Skill marks enemies. The charged attack collects it.
+Sethos|90||E,Q,A~8||
+Clorinde|90||Q,E,=(Attack ×3, then Skill) until the Skill ends ~~ (N3 E)(7s)||
+Emilie|12|E,A2,Q|||
+Kachina|20|E,Q|||
+Kinich|90||E,Q,=(Attack ×2, then hold Skill) ×4 ~~ (N2 hE)×4||
+Mualani|90||E,=Surf into enemies and attack once her gauge is full. Do this ×3 ~~ (surf N1)×3,Q||
+Xilonen|48|E,A2|||Use her Burst when you need healing.
+Chasca|90||E,=Hold attack until the bullets are loaded, then let go. Do this ×4 ~~ C×4,Q||
+Ororon|44|E,Q|||
+Mavuika|44|E|Q,=Hold attack for about 7s ~~ C(7s)|E|
+Citlali|42|E,Q|||
+Lan Yan|40|E,Q|||
+Yumemizuki Mizuki|50|Q,E|Q,E,=Let her float into enemies for 5s ~~ float(5s)||
+Iansan|62|E,Q|||
+Varesa|90||E,P1,E,P1,Q,P1||
+Escoffier|28|E,Q|||
+Ifa|46|E,=Shoot for a few seconds ~~ N1(3s),Q|||
+Skirk|90||E,=Attack ×5 ~~ N5,Q,=Attack ×5 ~~ N5,=Attack ×5, then charged attack ~~ N5C,=Attack ×5 ~~ N5||The charged attack absorbs Void Rifts, the marks left near enemies when your team freezes them. That refills the meter that keeps her Skill going.
+Dahlia|44|E,Q|||
+Ineffa|12|E,Q|||
+Lauma|24|E,Q|||
+Flins|90||E,E,Q,A~5,E,Q||After his second Skill press the Burst is a cheaper, quick one.
+Aino|26|E,Q|||
+Nefer|90||E,C3,E,C3,Q||
+Durin|16|E,E,Q|||The second Skill press picks his team support form.
+Jahoda|46|E,Q|||
+Columbina|10|E,Q|||
+Zibai|90||E,Q,=Attack for about 13s. Press Skill whenever it lights up ~~ {N}(13s)+E||
+Illuga|60|E,Q|||
+Varka|90||E,=Attack for about 11s. Press Skill whenever it lights up ~~ {N}(11s)+E,Q||
+Lohen|90||E,=Attack. Press Skill each time it lights up (3 times) ~~ ({N} E)×3,Q||
+Linnea|15|E,Q|||
+Nicole|15|E,Q|||
+Prune|54|E,E,Q|||
+Sandrone|90||C~5,E,Q,C~5||
+Alyosha|25|E,Q|||
+Odette|46|E,Q,E|E,Q,E,A~4||
+Vodyanitsa|30|E,Q|||
+Vesna|90||E,Q,=Attack for about 12s. Press Skill whenever it is ready ~~ {N}(12s)+E||
+Mitya|20|E,Q|||
+Valeriy|40|E,C1,Q|||
+Danica|32|E,Q|E,A~4,E,Q,E,A~6||
+Anastasya|50|E,Q|hE,Q,A~12,=Skill ×3 once your teammates unlock ~~ EEE||You can't switch in while her Burst runs. When she unlocks, switch to her once for a free hit. // Her Burst locks your teammates for a while. That is normal, so do their steps first.
